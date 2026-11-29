@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T12:06:28+09:00",
- "today": "2026-11-28",
+ "generated_at": "2026-11-29T10:53:55+09:00",
+ "today": "2026-11-29",
  "venues": {
   "hsr": {
    "name": "HSR九州",
@@ -205,7 +205,7 @@
    "label": "4輪走行会一覧",
    "url": "https://autopolis.jp/ap/entry/car/",
    "ok": true,
-   "count": 19,
+   "count": 18,
    "note": null
   },
   {
@@ -7544,7 +7544,7 @@
    "kind": "free",
    "cls": "ミニバイク(半日)",
    "vehicle": "bike",
-   "remain": 8,
+   "remain": "✕",
    "price": 3300,
    "source": "ms-event"
   },
@@ -7570,7 +7570,7 @@
    "kind": "free",
    "cls": "モタード（半日）",
    "vehicle": "bike",
-   "remain": 10,
+   "remain": 6,
    "price": 3300,
    "source": "ms-event"
   },
@@ -12089,15 +12089,15 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "9f22205702b9",
+   "id": "7c53b542cc19",
    "venue": "ap",
    "course": "lakeside",
    "date": "2026-12-17",
-   "title": "未定(仮)",
-   "kind": "event",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
    "start": "10:00",
    "end": "17:00",
-   "note": "ゲートオープン 06:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
    "source": "autopolis.jp"
   },
   {
@@ -13705,11 +13705,11 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "e3384c80a0db",
+   "id": "c3e70490842a",
    "venue": "ap",
    "course": "lakeside",
    "date": "2026-12-23",
-   "title": "10:00~12:00 貸切",
+   "title": "10:00~12:00 貸切、13:00~15:00 貸切",
    "kind": "private",
    "start": "10:00",
    "end": "17:00",
