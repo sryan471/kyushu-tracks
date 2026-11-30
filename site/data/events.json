@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T10:53:55+09:00",
- "today": "2026-11-29",
+ "generated_at": "2026-11-30T11:28:25+09:00",
+ "today": "2026-11-30",
  "venues": {
   "hsr": {
    "name": "HSR九州",
@@ -187,8 +187,8 @@
    "label": "コーススケジュール",
    "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/",
    "ok": true,
-   "count": 240,
-   "note": "11月(2026-10-29更新)、12月(2026-11-20更新)、1月(調整中)"
+   "count": 243,
+   "note": "11月(2026-10-29更新)、12月(2026-11-29更新)、1月(調整中)"
   },
   {
    "venue": "ap",
@@ -205,7 +205,7 @@
    "label": "4輪走行会一覧",
    "url": "https://autopolis.jp/ap/entry/car/",
    "ok": true,
-   "count": 18,
+   "count": 16,
    "note": null
   },
   {
@@ -8928,6 +8928,18 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "0c3a709a238c",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2026-12-04",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "15:00",
+   "end": "16:00",
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2026/11/2026_taiken_winter.pdf",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "91d266bc63e4",
    "venue": "spa",
    "course": "onroad",
@@ -11256,6 +11268,17 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "c89b7284cee2",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2026-12-13",
+   "title": "ライセンス講習 設定日（CL）",
+   "kind": "open",
+   "cls": "CL",
+   "url": "https://autopolis.jp/ap/member/introduction/#license",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "cdad204d393f",
    "venue": "hsr",
    "course": "circuit",
@@ -11587,16 +11610,15 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "ede2d888e78f",
+   "id": "a229a417cc0e",
    "venue": "ap",
    "course": "racing",
    "date": "2026-12-13",
-   "title": "PIT予約 CL 講習日",
-   "kind": "school",
+   "title": "体験走行",
+   "kind": "trial",
    "start": "16:00",
    "end": "17:00",
-   "url": "https://www1.ms-event.net/apweb/user/?a=timesc.timesc_list&sel_course=pit",
-   "note": "ゲートオープン 06:00",
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2026/11/2026_taiken_winter.pdf",
    "source": "autopolis.jp"
   },
   {
@@ -12659,6 +12681,17 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "bf2903946241",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2026-12-19",
+   "title": "ライセンス講習 設定日（CL）",
+   "kind": "open",
+   "cls": "CL",
+   "url": "https://autopolis.jp/ap/member/introduction/#license",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "cebbb30edfee",
    "venue": "hsr",
    "course": "dream",
@@ -13282,16 +13315,15 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "ae4da1751250",
+   "id": "d87622fe0c91",
    "venue": "ap",
    "course": "racing",
    "date": "2026-12-19",
-   "title": "PIT予約 CL 講習日",
-   "kind": "school",
+   "title": "体験走行",
+   "kind": "trial",
    "start": "16:00",
    "end": "17:00",
-   "url": "https://www1.ms-event.net/apweb/user/?a=timesc.timesc_list&sel_course=pit",
-   "note": "ゲートオープン 06:00",
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2026/11/2026_taiken_winter.pdf",
    "source": "autopolis.jp"
   },
   {
@@ -13599,16 +13631,15 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "bccf1c6cee5f",
+   "id": "7820fc53fa55",
    "venue": "ap",
    "course": "racing",
    "date": "2026-12-21",
-   "title": "PIT予約",
-   "kind": "event",
+   "title": "体験走行",
+   "kind": "trial",
    "start": "16:00",
    "end": "17:00",
-   "url": "https://www1.ms-event.net/apweb/user/?a=timesc.timesc_list&sel_course=pit",
-   "note": "ゲートオープン 06:00",
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2026/11/2026_taiken_winter.pdf",
    "source": "autopolis.jp"
   },
   {
@@ -14054,16 +14085,15 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "12df8f3c6d10",
+   "id": "1868a4aae3c6",
    "venue": "ap",
    "course": "racing",
    "date": "2026-12-23",
-   "title": "PIT予約",
-   "kind": "event",
+   "title": "体験走行",
+   "kind": "trial",
    "start": "16:00",
    "end": "17:00",
-   "url": "https://www1.ms-event.net/apweb/user/?a=timesc.timesc_list&sel_course=pit",
-   "note": "ゲートオープン 06:00",
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2026/11/2026_taiken_winter.pdf",
    "source": "autopolis.jp"
   },
   {
@@ -14512,16 +14542,15 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "64c4d22c3ebd",
+   "id": "c9cfc22d4054",
    "venue": "ap",
    "course": "racing",
    "date": "2026-12-24",
-   "title": "PIT予約",
-   "kind": "event",
+   "title": "体験走行",
+   "kind": "trial",
    "start": "16:00",
    "end": "17:00",
-   "url": "https://www1.ms-event.net/apweb/user/?a=timesc.timesc_list&sel_course=pit",
-   "note": "ゲートオープン 06:00",
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2026/11/2026_taiken_winter.pdf",
    "source": "autopolis.jp"
   },
   {
