@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T11:28:25+09:00",
- "today": "2026-11-30",
+ "generated_at": "2026-12-01T18:44:55+09:00",
+ "today": "2026-12-01",
  "venues": {
   "hsr": {
    "name": "HSR九州",
@@ -76,15 +76,6 @@
   {
    "venue": "hsr",
    "course": "circuit",
-   "label": "2026年11月 走行スケジュール",
-   "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit",
-   "ok": true,
-   "count": 78,
-   "note": null
-  },
-  {
-   "venue": "hsr",
-   "course": "circuit",
    "label": "2026年12月 走行スケジュール",
    "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit",
    "ok": true,
@@ -111,12 +102,12 @@
   },
   {
    "venue": "hsr",
-   "course": "dream",
-   "label": "2026年11月 走行スケジュール",
-   "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream",
+   "course": "circuit",
+   "label": "2027年3月 走行スケジュール",
+   "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit",
    "ok": true,
-   "count": 31,
-   "note": null
+   "count": 0,
+   "note": "未公開"
   },
   {
    "venue": "hsr",
@@ -133,13 +124,22 @@
    "label": "2027年1月 走行スケジュール",
    "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream",
    "ok": true,
-   "count": 17,
+   "count": 13,
    "note": null
   },
   {
    "venue": "hsr",
    "course": "dream",
    "label": "2027年2月 走行スケジュール",
+   "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream",
+   "ok": true,
+   "count": 0,
+   "note": "未公開"
+  },
+  {
+   "venue": "hsr",
+   "course": "dream",
+   "label": "2027年3月 走行スケジュール",
    "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream",
    "ok": true,
    "count": 0,
@@ -160,8 +160,8 @@
    "label": "オンロードコーススケジュール",
    "url": "https://autopolis.jp/spa/member/sports-run/course-schedule/",
    "ok": true,
-   "count": 795,
-   "note": "11月(11/15更新)、12月(11/15更新)、1月(11/15更新)"
+   "count": 793,
+   "note": "12月(12/1更新)、1月(12/1更新)、11月(11/15更新)"
   },
   {
    "venue": "spa",
@@ -170,7 +170,7 @@
    "url": "https://autopolis.jp/spa/member/sports-run/rindoucourse-schedule/",
    "ok": true,
    "count": 64,
-   "note": "11月(11/20更新)、12月(11/20更新)、1月(11/20更新)"
+   "note": "12月(12/1更新)、1月(12/1更新)、11月(11/20更新)"
   },
   {
    "venue": "spa",
@@ -187,8 +187,8 @@
    "label": "コーススケジュール",
    "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/",
    "ok": true,
-   "count": 243,
-   "note": "11月(2026-10-29更新)、12月(2026-11-29更新)、1月(調整中)"
+   "count": 121,
+   "note": "12月(2026-11-29更新)、1月(調整中)、2月(調整中)"
   },
   {
    "venue": "ap",
@@ -196,8 +196,8 @@
    "label": "コーススケジュール",
    "url": "https://autopolis.jp/ap/member/sports-run/lakeside-course-schedule/",
    "ok": true,
-   "count": 61,
-   "note": "11月(2026-10-16更新)、12月(2026-11-28更新)、1月(調整中)"
+   "count": 31,
+   "note": "12月(2026-11-28更新)、1月(調整中)、2月(調整中)"
   },
   {
    "venue": "ap",
@@ -223,8 +223,8 @@
    "label": "年間スケジュール (PDF)",
    "url": "https://autopolis.jp/ap/wp-content/uploads/2025/12/2026AUTOPOLISschedule.pdf",
    "ok": true,
-   "count": 14,
-   "note": "PDFから18件抽出、未公開月の14件を採用"
+   "count": 17,
+   "note": "PDFから18件抽出、未公開月の17件を採用"
   }
  ],
  "events": [
@@ -755,37 +755,16 @@
    "source": "autopolis.jp/spa/calender"
   },
   {
-   "id": "4258b90c796b",
+   "id": "93c1219b970a",
    "venue": "ap",
    "course": "racing",
    "date": "2026-11-01",
-   "title": "2026ゴールドカップレース第5戦 ※入場料1,500円（中学生以下無料） タイムスケジュール",
+   "title": "ゴールドカップレース第5戦",
    "kind": "race",
-   "url": "https://autopolis.jp/ap/entry/race-car/gold-cup/",
-   "note": "ゲートオープン 05:30",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "566d68db6a16",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-01",
-   "title": "エンジョイミニバイクスクール（フリー走行枠もあります。詳しくはRSGまでお問い合わせください。）",
-   "kind": "school",
-   "vehicle": "bike",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2023/12/155/",
-   "source": "ms-event"
-  },
-  {
-   "id": "d3b28a1a08cc",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-01",
-   "title": "モトパラダイス走行会",
-   "kind": "event",
-   "vehicle": "bike",
-   "url": "http://dunemoto.com/news",
-   "source": "ms-event"
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2025/12/2026AUTOPOLISschedule.pdf",
+   "note": "開催レース：VITA2.5時間耐久レース/AP86/BRZ第4戦 / 併催レース：GRYarisCup第4戦/サーキットトライアル",
+   "source": "pdf",
+   "approx": true
   },
   {
    "id": "ba03b05cd10d",
@@ -843,18 +822,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "dbaea926c12e",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-01",
-   "title": "貸切予約 受付中（7日前まで）",
-   "kind": "open",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
-   "source": "autopolis.jp"
   },
   {
    "id": "230af3474fa5",
@@ -1091,16 +1058,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "cb7c3f2e5970",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-02",
-   "title": "コースメンテナンス",
-   "kind": "closed",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "fc36478ba37d",
    "venue": "spa",
    "course": "onroad",
@@ -1117,41 +1074,6 @@
    "title": "定休日",
    "kind": "closed",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "db1b12923cd2",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-02",
-   "title": "貸切予約 受付中（7日前まで）",
-   "kind": "open",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "39768c4613c6",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-02",
-   "title": "体験走行",
-   "kind": "trial",
-   "start": "12:00",
-   "end": "12:30",
-   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "a13e370fda4a",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-03",
-   "title": "クルマでEnjoy R-6",
-   "kind": "event",
-   "vehicle": "car",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2023/12/192/",
-   "source": "ms-event"
   },
   {
    "id": "06d8e607e224",
@@ -1185,32 +1107,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "07ff8fa59395",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-03",
-   "title": "貸切",
-   "kind": "private",
-   "start": "09:00",
-   "end": "12:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "e1af54736e0b",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S3",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "f997b4f135ec",
    "venue": "spa",
    "course": "onroad",
@@ -1224,21 +1120,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "f53b2ae9be22",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S2",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "7c6a13dc7086",
    "venue": "spa",
    "course": "onroad",
@@ -1250,33 +1131,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "5e57e8830a69",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-03",
-   "title": "走行会",
-   "kind": "event",
-   "start": "10:00",
-   "end": "17:00",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "03b983330cfb",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S1",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "S1",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "84770e3b988e",
@@ -1305,21 +1159,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "dce2d7914698",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S3",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "6d179e102e72",
    "venue": "spa",
    "course": "onroad",
@@ -1331,21 +1170,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "57a00e254dfb",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S2",
-   "kind": "free",
-   "start": "11:00",
-   "end": "11:30",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "2de4f0c714cd",
@@ -1374,21 +1198,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "f53f95f5f286",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S1",
-   "kind": "free",
-   "start": "11:30",
-   "end": "12:00",
-   "cls": "S1",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "c11279da06a9",
    "venue": "spa",
    "course": "onroad",
@@ -1402,47 +1211,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "a352803738b8",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-03",
-   "title": "体験走行",
-   "kind": "trial",
-   "start": "12:00",
-   "end": "12:30",
-   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "77aa9e8dee1d",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-03",
-   "title": "ピレリスキルアップ FUN RIDE 2026",
-   "kind": "event",
-   "start": "13:00",
-   "end": "16:00",
-   "vehicle": "bike",
-   "url": "https://rsg-sports.com/",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "9f3a550e5a07",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S3",
-   "kind": "free",
-   "start": "13:00",
-   "end": "13:30",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "afb886a5ac39",
    "venue": "spa",
    "course": "onroad",
@@ -1452,96 +1220,6 @@
    "start": "13:00",
    "end": "16:00",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "0dd262360d48",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S2",
-   "kind": "free",
-   "start": "13:30",
-   "end": "14:00",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "f3447dd22b01",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S1",
-   "kind": "free",
-   "start": "14:00",
-   "end": "14:30",
-   "cls": "S1",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "151bbbca8fd6",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S3",
-   "kind": "free",
-   "start": "14:30",
-   "end": "15:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "62745ace26b4",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S2",
-   "kind": "free",
-   "start": "15:00",
-   "end": "15:30",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "6157f7daf7f0",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S1",
-   "kind": "free",
-   "start": "15:30",
-   "end": "16:00",
-   "cls": "S1",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "61c1a8fd9182",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S3",
-   "kind": "free",
-   "start": "16:00",
-   "end": "16:30",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "8abc2ef76180",
@@ -1570,21 +1248,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "b1ee43ca51c2",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-03",
-   "title": "S2",
-   "kind": "free",
-   "start": "16:30",
-   "end": "17:00",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "f0249033e089",
    "venue": "spa",
    "course": "onroad",
@@ -1596,24 +1259,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "71b68faf5237",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-04",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "a1a53d29fd3f",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-04",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
   },
   {
    "id": "cc04640f4e6c",
@@ -1905,24 +1550,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "9b93535c4d4c",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-05",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "fefc2dba8787",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-05",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
   },
   {
    "id": "18300a01810e",
@@ -2273,31 +1900,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "23cdcce5d253",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-06",
-   "title": "世界のマスーさんドリフト走行会",
-   "kind": "event",
-   "start": "10:00",
-   "end": "17:00",
-   "vehicle": "car",
-   "url": "https://ws.formzu.net/fgen/S521155090/",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "d817fb59a1f3",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-06",
-   "title": "貸切",
-   "kind": "private",
-   "start": "10:00",
-   "end": "17:00",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "41608586d2f2",
    "venue": "spa",
    "course": "onroad",
@@ -2532,67 +2134,29 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "94e7852d0625",
+   "id": "8f4f2ce000c4",
    "venue": "ap",
    "course": "racing",
    "date": "2026-11-07",
-   "title": "ライセンス講習 設定日（CL）",
-   "kind": "open",
-   "cls": "CL",
-   "url": "https://autopolis.jp/ap/member/introduction/#license",
-   "source": "autopolis.jp"
+   "title": "ONE&TWOクラブミーティング秋の走行会",
+   "kind": "event",
+   "date_end": "2026-11-08",
+   "vehicle": "bike",
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2025/12/2026AUTOPOLISschedule.pdf",
+   "source": "pdf",
+   "approx": true
   },
   {
-   "id": "4d96c2b4d2b0",
-   "venue": "hsr",
-   "course": "dream",
+   "id": "2ccc6d3dec13",
+   "venue": "ap",
+   "course": "racing",
    "date": "2026-11-07",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
+   "title": "ONE＆TWOクラブミーティング",
+   "kind": "event",
    "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "31c8657e156e",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-07",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": 4,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "fbcdabfbcc97",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-07",
-   "title": "モタード（1日）",
-   "kind": "free",
-   "cls": "モタード（1日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "eb0c32296c5f",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-07",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 10,
-   "price": 3300,
-   "source": "ms-event"
+   "url": "http://www.onetwo-club.net/",
+   "note": "主催: ワンツークラブ",
+   "source": "autopolis.jp/entry"
   },
   {
    "id": "550962346a83",
@@ -2605,362 +2169,16 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "01b9a9654dc3",
+   "id": "4abea6785946",
    "venue": "ap",
    "course": "racing",
-   "date": "2026-11-07",
-   "title": "2B",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "b7c368a311e3",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "F",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "97b6beacb841",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-07",
-   "title": "2S",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "2S",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "de735df0261f",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "S3",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "9659fab122ea",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-07",
-   "title": "DORIYOKA DRIFT FESTIVAL",
+   "date": "2026-11-08",
+   "title": "ONE＆TWOクラブミーティング",
    "kind": "event",
-   "start": "10:00",
-   "end": "17:00",
-   "vehicle": "car",
-   "url": "https://x.com/tsuriyokach?s=20",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "a1e086d9de08",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-07",
-   "title": "ライディングスクール（RS）",
-   "kind": "school",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "RS",
    "vehicle": "bike",
-   "url": "http://www.tmr-hp.com/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "b4f2edc9facc",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "S2",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "cfb7710f175e",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-07",
-   "title": "2B",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "a2a2e492f0d0",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "S1",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "S1",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "68146d2a04b0",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-07",
-   "title": "2S",
-   "kind": "free",
-   "start": "11:00",
-   "end": "11:30",
-   "cls": "2S",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "342e93114778",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "F",
-   "kind": "free",
-   "start": "11:00",
-   "end": "11:30",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "91931553e1dd",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "S3",
-   "kind": "free",
-   "start": "11:30",
-   "end": "12:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "b66632ec8f41",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-07",
-   "title": "体験走行",
-   "kind": "trial",
-   "start": "12:00",
-   "end": "12:30",
-   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "51dddf71858a",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-07",
-   "title": "2B",
-   "kind": "free",
-   "start": "13:00",
-   "end": "13:30",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "f48cea05a320",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "S2",
-   "kind": "free",
-   "start": "13:00",
-   "end": "13:30",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "dde02b7a06e0",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-07",
-   "title": "ＯＮＥ＆ＴＷＯクラブミーティング",
-   "kind": "event",
-   "start": "13:30",
-   "end": "17:00",
    "url": "http://www.onetwo-club.net/",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "a3088006c6a3",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "S1",
-   "kind": "free",
-   "start": "13:30",
-   "end": "14:00",
-   "cls": "S1",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "86d3f8b6cc07",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "F",
-   "kind": "free",
-   "start": "14:00",
-   "end": "14:30",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": 9,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "67663a393b0e",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "S3",
-   "kind": "free",
-   "start": "14:30",
-   "end": "15:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "301a64822c34",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "S2",
-   "kind": "free",
-   "start": "15:00",
-   "end": "15:30",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "71538bd1d887",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "S1",
-   "kind": "free",
-   "start": "15:30",
-   "end": "16:00",
-   "cls": "S1",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "db481dfd2c42",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "F",
-   "kind": "free",
-   "start": "16:00",
-   "end": "16:30",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "df9c8979ffc6",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-07",
-   "title": "S3",
-   "kind": "free",
-   "start": "16:30",
-   "end": "17:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "7f0b7cad1336",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-08",
-   "title": "ライセンス講習 設定日（CL）",
-   "kind": "open",
-   "cls": "CL",
-   "url": "https://autopolis.jp/ap/member/introduction/#license",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "7ff420046690",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-08",
-   "title": "コースクローズ",
-   "kind": "closed",
-   "source": "ms-event"
-  },
-  {
-   "id": "a8ba1a629f79",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-08",
-   "title": "レッツ レン耐",
-   "kind": "race",
-   "url": "http://rentai.takuma-gp.com/",
-   "source": "ms-event"
+   "note": "主催: ワンツークラブ",
+   "source": "autopolis.jp/entry"
   },
   {
    "id": "2ab91fc702d8",
@@ -2971,110 +2189,6 @@
    "kind": "race",
    "url": "https://autopolis.jp/spa/entry/race-bike/gogo-5tai/",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "5b04997aead1",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-08",
-   "title": "2B",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "b4d3b95f51e4",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-08",
-   "title": "2S",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "2S",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "84a592bc753d",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-08",
-   "title": "2B",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "2ed6153d8245",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-08",
-   "title": "JZ FESTIVAL 2026",
-   "kind": "event",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://www.instagram.com/jz_fes/",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "31634f48cedd",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-08",
-   "title": "2S",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "2S",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "59c7d16608b5",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-08",
-   "title": "2B",
-   "kind": "free",
-   "start": "11:00",
-   "end": "11:30",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "0502c2f61d66",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-08",
-   "title": "体験走行",
-   "kind": "trial",
-   "start": "11:30",
-   "end": "12:00",
-   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "a03cc3f6e7bf",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-08",
-   "title": "ONE＆TWOクラブミーティング・秋の走行会",
-   "kind": "event",
-   "start": "12:30",
-   "end": "17:00",
-   "vehicle": "bike",
-   "url": "http://www.onetwo-club.net/",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
   },
   {
    "id": "a6d7cc9f6525",
@@ -3095,47 +2209,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "2b6e59768ce9",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-09",
-   "title": "貸切",
-   "kind": "private",
-   "start": "10:00",
-   "end": "17:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "d9c3fe50ef66",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-09",
-   "title": "貸切予約 受付中（7日前まで）",
-   "kind": "open",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "58eeadac29a0",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-10",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "cf497b1c0af4",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-10",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "3b72c9bd3f64",
    "venue": "spa",
    "course": "onroad",
@@ -3154,58 +2227,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "d9db4a078db1",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-11",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "ecb78f570e5d",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-11",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": 8,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "e47bc7bcd4f7",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-11",
-   "title": "モタード（1日）",
-   "kind": "free",
-   "cls": "モタード（1日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "f3853475df75",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-11",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 10,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "52bb297cbec0",
    "venue": "spa",
    "course": "offroad",
@@ -3215,17 +2236,6 @@
    "url": "https://autopolis.jp/spa/member/offroad/",
    "note": "9:00～17:00（12:00～13:00昼休み）",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "12e586f7b8cb",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-11",
-   "title": "貸切（HC長崎様）",
-   "kind": "private",
-   "start": "09:00",
-   "end": "12:00",
-   "source": "ms-event"
   },
   {
    "id": "7403597f4431",
@@ -3252,30 +2262,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "e9b481f7283a",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-11",
-   "title": "貸切",
-   "kind": "private",
-   "start": "10:00",
-   "end": "17:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "f549ed9d4250",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-11",
-   "title": "車好き♡バケーション",
-   "kind": "event",
-   "start": "10:00",
-   "end": "17:00",
-   "vehicle": "car",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
   },
   {
    "id": "5453ba486f3d",
@@ -3356,21 +2342,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "8575f1f36da9",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-11",
-   "title": "4",
-   "kind": "free",
-   "start": "13:00",
-   "end": "13:30",
-   "cls": "4",
-   "vehicle": "car",
-   "remain": 6,
-   "price": 4950,
-   "source": "ms-event"
-  },
-  {
    "id": "6abf0d60d27a",
    "venue": "spa",
    "course": "onroad",
@@ -3397,20 +2368,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "922a55cd54fb",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-11",
-   "title": "R",
-   "kind": "free",
-   "start": "13:30",
-   "end": "14:00",
-   "cls": "R",
-   "remain": 9,
-   "price": 4950,
-   "source": "ms-event"
-  },
-  {
    "id": "d9160f32045c",
    "venue": "spa",
    "course": "onroad",
@@ -3422,21 +2379,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "1ac48d7d9b03",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-11",
-   "title": "4",
-   "kind": "free",
-   "start": "14:00",
-   "end": "14:30",
-   "cls": "4",
-   "vehicle": "car",
-   "remain": 10,
-   "price": 4950,
-   "source": "ms-event"
   },
   {
    "id": "9c75395721ac",
@@ -3465,20 +2407,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "554daae8a117",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-11",
-   "title": "R",
-   "kind": "free",
-   "start": "14:30",
-   "end": "15:00",
-   "cls": "R",
-   "remain": 8,
-   "price": 4950,
-   "source": "ms-event"
-  },
-  {
    "id": "9d250734be5c",
    "venue": "spa",
    "course": "onroad",
@@ -3490,21 +2418,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "dcdcae812cc1",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-11",
-   "title": "4",
-   "kind": "free",
-   "start": "15:00",
-   "end": "15:30",
-   "cls": "4",
-   "vehicle": "car",
-   "remain": "◯",
-   "price": 4950,
-   "source": "ms-event"
   },
   {
    "id": "5da941034053",
@@ -3531,20 +2444,6 @@
    "cls": "B",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "25bc6961013d",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-11",
-   "title": "R",
-   "kind": "free",
-   "start": "15:30",
-   "end": "16:00",
-   "cls": "R",
-   "remain": 9,
-   "price": 4950,
-   "source": "ms-event"
   },
   {
    "id": "96aa2ef67d9f",
@@ -3654,29 +2553,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "fbc4b68637a4",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-12",
-   "title": "ティーズセレクション走行会",
-   "kind": "event",
-   "start": "10:00",
-   "end": "17:00",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "88cd79a548c6",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-12",
-   "title": "貸切",
-   "kind": "private",
-   "start": "10:00",
-   "end": "17:00",
-   "source": "autopolis.jp"
   },
   {
    "id": "c5d1c8361cdc",
@@ -3970,29 +2846,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "5b858eb130f0",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-13",
-   "title": "貸切",
-   "kind": "private",
-   "start": "10:00",
-   "end": "17:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "fa2ba41a54f0",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-13",
-   "title": "貸切予約 受付中（7日前まで）",
-   "kind": "open",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "7405f8bf7903",
    "venue": "spa",
    "course": "onroad",
@@ -4227,69 +3080,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "bdda8b8a004f",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "ライセンス講習 設定日（CL）",
-   "kind": "open",
-   "cls": "CL",
-   "url": "https://autopolis.jp/ap/member/introduction/#license",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "6546bc14de1f",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-14",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "6885bbe9287a",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-14",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": 6,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "999364842009",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-14",
-   "title": "モタード（1日）",
-   "kind": "free",
-   "cls": "モタード（1日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "f27cb96bc4d8",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-14",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 10,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "2fd64ba8d49e",
    "venue": "spa",
    "course": "onroad",
@@ -4321,31 +3111,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "1e91bdd1351e",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "4F",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "e463d5297bea",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-14",
-   "title": "エンジョイ耐久練習会（詳しくはRSGにお問い合わせください。）",
-   "kind": "event",
-   "start": "09:00",
-   "end": "12:00",
-   "vehicle": "bike",
-   "source": "ms-event"
-  },
-  {
    "id": "026639f4b1a3",
    "venue": "spa",
    "course": "onroad",
@@ -4359,19 +3124,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "3a45ab693de5",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "4TN",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "4TN",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "18f97f9cb95e",
    "venue": "spa",
    "course": "onroad",
@@ -4383,31 +3135,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "91030b8dc78a",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "2B",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "9172102b59a7",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-14",
-   "title": "貸切予約 受付中（7日前まで）",
-   "kind": "open",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
-   "source": "autopolis.jp"
   },
   {
    "id": "e0f104aed5bb",
@@ -4436,19 +3163,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "ce3d8eab770a",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "2S",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "2S",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "97de0c73ac51",
    "venue": "spa",
    "course": "onroad",
@@ -4460,19 +3174,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "8d3dd8a48421",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "4F",
-   "kind": "free",
-   "start": "11:00",
-   "end": "11:30",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
   },
   {
    "id": "4dd16fe087e2",
@@ -4501,19 +3202,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "bec2a1a02617",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "4TN",
-   "kind": "free",
-   "start": "11:30",
-   "end": "12:00",
-   "cls": "4TN",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "fbc19567df88",
    "venue": "spa",
    "course": "onroad",
@@ -4527,46 +3215,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "1f01aa58e615",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "体験走行",
-   "kind": "trial",
-   "start": "12:00",
-   "end": "12:30",
-   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "b9c931f015f1",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "2B",
-   "kind": "free",
-   "start": "13:00",
-   "end": "13:30",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "16a6b4f66736",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-14",
-   "title": "S3",
-   "kind": "free",
-   "start": "13:00",
-   "end": "13:30",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "707db717c2b0",
    "venue": "spa",
    "course": "onroad",
@@ -4576,118 +3224,6 @@
    "start": "13:00",
    "end": "15:00",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "381ec800be2d",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "2S",
-   "kind": "free",
-   "start": "13:30",
-   "end": "14:00",
-   "cls": "2S",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "034ca90ceefa",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-14",
-   "title": "S2",
-   "kind": "free",
-   "start": "13:30",
-   "end": "14:00",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "c410a4d981e1",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "4F",
-   "kind": "free",
-   "start": "14:00",
-   "end": "14:30",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "d92ac0a5ca48",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-14",
-   "title": "S1",
-   "kind": "free",
-   "start": "14:00",
-   "end": "14:30",
-   "cls": "S1",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "485af5c99876",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "4TN",
-   "kind": "free",
-   "start": "14:30",
-   "end": "15:00",
-   "cls": "4TN",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "04a30317a475",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-14",
-   "title": "S3",
-   "kind": "free",
-   "start": "14:30",
-   "end": "15:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "68138a22186a",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "2B",
-   "kind": "free",
-   "start": "15:00",
-   "end": "15:30",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "714e89092616",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-14",
-   "title": "S2",
-   "kind": "free",
-   "start": "15:00",
-   "end": "15:30",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "38135b1de800",
@@ -4716,34 +3252,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "3b064c0481c7",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "2S",
-   "kind": "free",
-   "start": "15:30",
-   "end": "16:00",
-   "cls": "2S",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "04e1cf73e4cd",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-14",
-   "title": "S1",
-   "kind": "free",
-   "start": "15:30",
-   "end": "16:00",
-   "cls": "S1",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "c6d250e6499e",
    "venue": "spa",
    "course": "onroad",
@@ -4755,34 +3263,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "a3f0430e32c9",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "4F",
-   "kind": "free",
-   "start": "16:00",
-   "end": "16:30",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "8c4fdfb4711d",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-14",
-   "title": "S3",
-   "kind": "free",
-   "start": "16:00",
-   "end": "16:30",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "0eadbef44295",
@@ -4811,34 +3291,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "e8d1291f65ea",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-14",
-   "title": "4TN",
-   "kind": "free",
-   "start": "16:30",
-   "end": "17:00",
-   "cls": "4TN",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "7afedefcdfec",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-14",
-   "title": "S2",
-   "kind": "free",
-   "start": "16:30",
-   "end": "17:00",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "c5bcc2dc9424",
    "venue": "spa",
    "course": "onroad",
@@ -4850,38 +3302,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "498e68c847c2",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "ライセンス講習 設定日（CL）",
-   "kind": "open",
-   "cls": "CL",
-   "url": "https://autopolis.jp/ap/member/introduction/#license",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "d4f44223e0a1",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-15",
-   "title": "SAGA CUP R-4",
-   "kind": "race",
-   "vehicle": "bike",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2023/12/182/",
-   "source": "ms-event"
-  },
-  {
-   "id": "f0b31e237615",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-15",
-   "title": "ウェルカム走行会",
-   "kind": "event",
-   "url": "https://x.com/cjaAM4aVCXjsHHH",
-   "source": "ms-event"
   },
   {
    "id": "125ecf215a66",
@@ -4915,19 +3335,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "93165d7a930f",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4F",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "f57396ab72af",
    "venue": "spa",
    "course": "onroad",
@@ -4941,19 +3348,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "9c3230f0cc00",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4TN-A",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "4TN-A",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "49ae6f7274e8",
    "venue": "spa",
    "course": "onroad",
@@ -4965,31 +3359,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "b628075abd0b",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4TN-B",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "4TN-B",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "0785ba269700",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-15",
-   "title": "NORTH NAGASAKI走行会",
-   "kind": "event",
-   "start": "10:00",
-   "end": "17:00",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
   },
   {
    "id": "9bf6f530f45c",
@@ -5018,19 +3387,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "1c29ae0580fc",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4F",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "9b6fbf0c434a",
    "venue": "spa",
    "course": "onroad",
@@ -5042,19 +3398,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "3e9d5cf5b467",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4TN-A",
-   "kind": "free",
-   "start": "11:00",
-   "end": "11:30",
-   "cls": "4TN-A",
-   "vehicle": "car",
-   "source": "autopolis.jp"
   },
   {
    "id": "bfe73112882d",
@@ -5083,19 +3426,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "c07f696db57c",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4TN-B",
-   "kind": "free",
-   "start": "11:30",
-   "end": "12:00",
-   "cls": "4TN-B",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "127dae627663",
    "venue": "spa",
    "course": "onroad",
@@ -5107,31 +3437,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "83ee8d85683f",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "体験走行",
-   "kind": "trial",
-   "start": "12:00",
-   "end": "12:30",
-   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "ef5aa511196a",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4F",
-   "kind": "free",
-   "start": "13:00",
-   "end": "13:30",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
   },
   {
    "id": "789356b4a9c1",
@@ -5160,19 +3465,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "bd959e3d8633",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4TN-A",
-   "kind": "free",
-   "start": "13:30",
-   "end": "14:00",
-   "cls": "4TN-A",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "3fb9835b8be0",
    "venue": "spa",
    "course": "onroad",
@@ -5184,19 +3476,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "df603c1d4d6a",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4TN-B",
-   "kind": "free",
-   "start": "14:00",
-   "end": "14:30",
-   "cls": "4TN-B",
-   "vehicle": "car",
-   "source": "autopolis.jp"
   },
   {
    "id": "2e4ccc48083a",
@@ -5225,19 +3504,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "8f962a6f2258",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4F",
-   "kind": "free",
-   "start": "14:30",
-   "end": "15:00",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "791f883f8e26",
    "venue": "spa",
    "course": "onroad",
@@ -5249,19 +3515,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "6ee961e3bff4",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4TN-A",
-   "kind": "free",
-   "start": "15:00",
-   "end": "15:30",
-   "cls": "4TN-A",
-   "vehicle": "car",
-   "source": "autopolis.jp"
   },
   {
    "id": "548476fb3a97",
@@ -5290,19 +3543,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "c86377d4ae85",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4TN-B",
-   "kind": "free",
-   "start": "15:30",
-   "end": "16:00",
-   "cls": "4TN-B",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "6d8f9f25772e",
    "venue": "spa",
    "course": "onroad",
@@ -5314,19 +3554,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "838ed8ed91a8",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4F",
-   "kind": "free",
-   "start": "16:00",
-   "end": "16:30",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
   },
   {
    "id": "34c33941c8ab",
@@ -5353,19 +3580,6 @@
    "cls": "B",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "98bfdf7b1819",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-15",
-   "title": "4TN",
-   "kind": "free",
-   "start": "16:30",
-   "end": "17:00",
-   "cls": "4TN",
-   "vehicle": "car",
-   "source": "autopolis.jp"
   },
   {
    "id": "8a02392db5bf",
@@ -5399,180 +3613,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "8a6e1cc3a328",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-16",
-   "title": "HOLIDAY DRIVING SCHOOL supported by DUNLOP",
-   "kind": "school",
-   "start": "10:00",
-   "end": "17:00",
-   "vehicle": "car",
-   "url": "https://autopolis.jp/ap/entry/car/holiday-driving_school/",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "1f234cde47fb",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-16",
-   "title": "KSP",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "KSP",
-   "vehicle": "kart",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "b3f59b3ff4a6",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-16",
-   "title": "2B",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "f1fcdae118b6",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-16",
-   "title": "2S",
-   "kind": "free",
-   "start": "11:00",
-   "end": "11:30",
-   "cls": "2S",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "6876af3e8666",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-16",
-   "title": "KSP",
-   "kind": "free",
-   "start": "11:30",
-   "end": "12:00",
-   "cls": "KSP",
-   "vehicle": "kart",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "bac898561752",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-16",
-   "title": "体験走行",
-   "kind": "trial",
-   "start": "12:00",
-   "end": "12:30",
-   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "4545234858ca",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-16",
-   "title": "2B",
-   "kind": "free",
-   "start": "13:00",
-   "end": "13:30",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "4f58e7fef438",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-16",
-   "title": "2S",
-   "kind": "free",
-   "start": "13:30",
-   "end": "14:00",
-   "cls": "2S",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "9dd50c7943fe",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-16",
-   "title": "KSP",
-   "kind": "free",
-   "start": "14:00",
-   "end": "14:30",
-   "cls": "KSP",
-   "vehicle": "kart",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "9291cbc965ca",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-16",
-   "title": "2B",
-   "kind": "free",
-   "start": "14:30",
-   "end": "15:00",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "192245611572",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-16",
-   "title": "2S",
-   "kind": "free",
-   "start": "15:00",
-   "end": "15:30",
-   "cls": "2S",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "2e20e4bb5b5b",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-16",
-   "title": "KSP",
-   "kind": "free",
-   "start": "15:30",
-   "end": "16:00",
-   "cls": "KSP",
-   "vehicle": "kart",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "9be7921b513f",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-17",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "8c6f6b4668d9",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-17",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "3098a53e9906",
    "venue": "spa",
    "course": "onroad",
@@ -5589,33 +3629,6 @@
    "title": "定休日",
    "kind": "closed",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "47a6e752e570",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-18",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "229a39826c77",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-18",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "ededc93267a6",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-18",
-   "title": "貸切",
-   "kind": "private",
-   "source": "ms-event"
   },
   {
    "id": "cff227fcf706",
@@ -5649,21 +3662,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "f100084e1242",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-18",
-   "title": "S3",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "5de3556bd156",
    "venue": "spa",
    "course": "onroad",
@@ -5677,21 +3675,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "c21e265b1913",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-18",
-   "title": "S2",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "bc3883ed8269",
    "venue": "spa",
    "course": "onroad",
@@ -5703,21 +3686,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "04288202f60c",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-18",
-   "title": "S3",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "8ffea592ad9a",
@@ -5744,21 +3712,6 @@
    "cls": "B",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "75e462fec703",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-18",
-   "title": "S2",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "f7ce5f966966",
@@ -5811,19 +3764,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "6687baec54bf",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-18",
-   "title": "エンジョイライディングスクール（詳しくはRSGにお問い合わせください。）",
-   "kind": "school",
-   "start": "12:00",
-   "end": "16:00",
-   "vehicle": "bike",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2025/04/572/",
-   "source": "ms-event"
   },
   {
    "id": "1892be946b74",
@@ -5980,24 +3920,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "6896472416ca",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-19",
-   "title": "施設クローズ 場内入場できません",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "112bd0906d19",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-19",
-   "title": "施設クローズ 場内入場できません",
-   "kind": "closed",
-   "source": "autopolis.jp"
   },
   {
    "id": "2c22b38ec72c",
@@ -6291,16 +4213,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "a3109bd94fe6",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-20",
-   "title": "鉄馬特別練習会",
-   "kind": "event",
-   "vehicle": "bike",
-   "source": "ms-event"
-  },
-  {
    "id": "a349b06c2b6c",
    "venue": "spa",
    "course": "onroad",
@@ -6332,19 +4244,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "ce189dc256d2",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4F",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "fa5027be6d60",
    "venue": "spa",
    "course": "onroad",
@@ -6358,19 +4257,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "1c595e3f2e75",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4TN-A",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "4TN-A",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "1023f0513897",
    "venue": "spa",
    "course": "onroad",
@@ -6382,33 +4268,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "965aab60fbcd",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4TN-B",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "4TN-B",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "47d3f4d16638",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-20",
-   "title": "第66回 フルスペックカーメイクサム 走行会",
-   "kind": "event",
-   "start": "10:00",
-   "end": "17:00",
-   "vehicle": "car",
-   "url": "http://fullspeccarmakesam.blog39.fc2.com/blog-category-12.html",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
   },
   {
    "id": "8660794d53ca",
@@ -6437,19 +4296,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "8e0c0cb2eb9c",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4F",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "57ad2c4696d4",
    "venue": "spa",
    "course": "onroad",
@@ -6461,19 +4307,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "8d4c84564dbd",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4TN-A",
-   "kind": "free",
-   "start": "11:00",
-   "end": "11:30",
-   "cls": "4TN-A",
-   "vehicle": "car",
-   "source": "autopolis.jp"
   },
   {
    "id": "94d6c9c3bc53",
@@ -6502,19 +4335,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "9f10be04c2ca",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4TN-B",
-   "kind": "free",
-   "start": "11:30",
-   "end": "12:00",
-   "cls": "4TN-B",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "59c5ce4b3dd1",
    "venue": "spa",
    "course": "onroad",
@@ -6526,31 +4346,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "770223afe116",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "体験走行",
-   "kind": "trial",
-   "start": "12:00",
-   "end": "12:30",
-   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "fd4ca27b6bc1",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4F",
-   "kind": "free",
-   "start": "13:00",
-   "end": "13:30",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
   },
   {
    "id": "d7d6c3743e87",
@@ -6579,19 +4374,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "df95a6d7d892",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4TN-A",
-   "kind": "free",
-   "start": "13:30",
-   "end": "14:00",
-   "cls": "4TN-A",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "42209bcac1fd",
    "venue": "spa",
    "course": "onroad",
@@ -6603,19 +4385,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "441cf48b6b49",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4TN-B",
-   "kind": "free",
-   "start": "14:00",
-   "end": "14:30",
-   "cls": "4TN-B",
-   "vehicle": "car",
-   "source": "autopolis.jp"
   },
   {
    "id": "7ab3ae3af70d",
@@ -6644,19 +4413,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "823af4210a6f",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4F",
-   "kind": "free",
-   "start": "14:30",
-   "end": "15:00",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "1c9a335501c6",
    "venue": "spa",
    "course": "onroad",
@@ -6668,19 +4424,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "b25f883f9fc5",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4TN-A",
-   "kind": "free",
-   "start": "15:00",
-   "end": "15:30",
-   "cls": "4TN-A",
-   "vehicle": "car",
-   "source": "autopolis.jp"
   },
   {
    "id": "889a81a5a93d",
@@ -6709,19 +4452,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "8afc5228230a",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4TN-B",
-   "kind": "free",
-   "start": "15:30",
-   "end": "16:00",
-   "cls": "4TN-B",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "887fe95200a1",
    "venue": "spa",
    "course": "onroad",
@@ -6733,19 +4463,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "70fe2606948a",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4F",
-   "kind": "free",
-   "start": "16:00",
-   "end": "16:30",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
   },
   {
    "id": "622e289dcc02",
@@ -6774,19 +4491,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "598a5b25e495",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-20",
-   "title": "4TN",
-   "kind": "free",
-   "start": "16:30",
-   "end": "17:00",
-   "cls": "4TN",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "7a9eb1f26cef",
    "venue": "spa",
    "course": "onroad",
@@ -6800,69 +4504,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "c109a9de793e",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-21",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "d9c296923ea7",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-21",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": 4,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "0d47aee4d9d2",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-21",
-   "title": "モタード（1日）",
-   "kind": "free",
-   "cls": "モタード（1日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "daccc7caf628",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-21",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 10,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "328ee4255b8b",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-21",
-   "title": "鉄馬 with TSK 乱戦の日",
-   "kind": "event",
-   "vehicle": "bike",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2023/12/167/",
-   "source": "ms-event"
-  },
-  {
    "id": "1082c238c6a9",
    "venue": "spa",
    "course": "onroad",
@@ -6873,103 +4514,16 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "f0f34307864d",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-21",
-   "title": "特別スポーツ走行",
-   "kind": "free",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://autopolis.jp/ap/wp-content/uploads/2026/11/2026-gc6-time-.pdf",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "18854311d915",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-21",
-   "title": "貸切予約 受付中（7日前まで）",
-   "kind": "open",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "196cea67de37",
+   "id": "b56c6998699e",
    "venue": "ap",
    "course": "racing",
    "date": "2026-11-22",
-   "title": "2026ゴールドカップレース第6戦 ※入場料1,500円（中学生以下無料）",
+   "title": "ゴールドカップレース第6戦開催レース：スーパーFJ/FJ1500第5戦/AP86/BRZ1時間耐久レース/BBS1500第3戦/第4戦",
    "kind": "race",
-   "url": "https://autopolis.jp/ap/entry/race-car/gold-cup/",
-   "note": "ゲートオープン 05:30",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "8da2e3c9da2c",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-22",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "47db1c29d19c",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-22",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": 7,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "eda3c38ceff0",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-22",
-   "title": "モタード（1日）",
-   "kind": "free",
-   "cls": "モタード（1日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "1093074093af",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-22",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 10,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "d59177e87bba",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-22",
-   "title": "鉄馬 with TSK 乱戦の日",
-   "kind": "event",
-   "vehicle": "bike",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2023/12/167/",
-   "source": "ms-event"
+   "vehicle": "car",
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2025/12/2026AUTOPOLISschedule.pdf",
+   "source": "pdf",
+   "approx": true
   },
   {
    "id": "f76dae6797b4",
@@ -6982,48 +4536,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "db826ec5dd50",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-22",
-   "title": "貸切予約 受付中（7日前まで）",
-   "kind": "open",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "82b2bb2e2dd9",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-23",
-   "title": "ライセンス講習 設定日（CL）",
-   "kind": "open",
-   "cls": "CL",
-   "url": "https://autopolis.jp/ap/member/introduction/#license",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "e5f539c39ac2",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-23",
-   "title": "DRAG WEST",
-   "kind": "race",
-   "source": "ms-event"
-  },
-  {
-   "id": "98b1cce1a229",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-23",
-   "title": "クルマでEnjoyTraining",
-   "kind": "school",
-   "vehicle": "car",
-   "source": "ms-event"
-  },
-  {
    "id": "fe689403825f",
    "venue": "spa",
    "course": "onroad",
@@ -7032,19 +4544,6 @@
    "kind": "trial",
    "url": "https://autopolis.jp/spa/entry/trial-run/",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "a49bcc16fdbd",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-23",
-   "title": "4TN",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "4TN",
-   "vehicle": "car",
-   "source": "autopolis.jp"
   },
   {
    "id": "d1f26cbcb25e",
@@ -7060,19 +4559,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "e4dfed00a829",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-23",
-   "title": "4F",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "f8c1e7916977",
    "venue": "spa",
    "course": "onroad",
@@ -7086,32 +4572,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "cf60617c4513",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-23",
-   "title": "4TN",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "4TN",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "c848fd380a42",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-23",
-   "title": "バリバリENJOY走",
-   "kind": "event",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://ssl.form-mailer.jp/fms/99b58eb2891584",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "e903d00b820c",
    "venue": "spa",
    "course": "onroad",
@@ -7121,45 +4581,6 @@
    "start": "10:00",
    "end": "12:00",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "2d4084a67b24",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-23",
-   "title": "4F",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "5bcad7acbca7",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-23",
-   "title": "KCC",
-   "kind": "event",
-   "start": "11:00",
-   "end": "12:30",
-   "url": "http://arterosso.co.jp/",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "13836131035c",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-23",
-   "title": "KCC【九州チャレンジカップ】",
-   "kind": "race",
-   "start": "13:00",
-   "end": "16:30",
-   "url": "http://arterosso.co.jp/",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
   },
   {
    "id": "1e3adaaedb35",
@@ -7173,35 +4594,6 @@
    "vehicle": "bike",
    "url": "https://rsg-sports.com/",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "ef31c563a3ee",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-23",
-   "title": "貸切",
-   "kind": "private",
-   "start": "16:30",
-   "end": "17:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "887f859be5c6",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-24",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "b6183ab0843c",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-24",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
   },
   {
    "id": "9ed1c8a871f3",
@@ -7222,24 +4614,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "6fcc485b3385",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-25",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "b3418e83e3ab",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-25",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "ff92309e4e0f",
    "venue": "spa",
    "course": "offroad",
@@ -7258,204 +4632,6 @@
    "title": "貸切",
    "kind": "private",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "1cd8f8614604",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-25",
-   "title": "F",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "8f70d2093ea9",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-25",
-   "title": "S3",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "2333dab62d0b",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-25",
-   "title": "S2",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "e79099a324f8",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-25",
-   "title": "F",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "0bc86629ade1",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-25",
-   "title": "S3",
-   "kind": "free",
-   "start": "11:00",
-   "end": "11:30",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "af8f5bb4e3cc",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-25",
-   "title": "S2",
-   "kind": "free",
-   "start": "11:30",
-   "end": "12:00",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "dd2039674ba8",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-25",
-   "title": "F",
-   "kind": "free",
-   "start": "13:00",
-   "end": "13:30",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "76a62ff31ade",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-25",
-   "title": "S3",
-   "kind": "free",
-   "start": "13:30",
-   "end": "14:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "f134e0cd9376",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-25",
-   "title": "S2",
-   "kind": "free",
-   "start": "14:00",
-   "end": "14:30",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "ca97f7c2a915",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-25",
-   "title": "F",
-   "kind": "free",
-   "start": "14:30",
-   "end": "15:00",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "7140edb480ed",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-25",
-   "title": "S3",
-   "kind": "free",
-   "start": "15:00",
-   "end": "15:30",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "9e7644717b25",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-25",
-   "title": "S2",
-   "kind": "free",
-   "start": "15:30",
-   "end": "16:00",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "c7c6c5b7edad",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-26",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "4f9d52c80ba5",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-26",
-   "title": "定休日",
-   "kind": "closed",
-   "source": "autopolis.jp"
   },
   {
    "id": "dc7cf6e78f90",
@@ -7485,94 +4661,6 @@
    "title": "貸切",
    "kind": "private",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "ecf654533c6b",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-27",
-   "title": "2026 CORNES Track Day Round2 in AUTO POLIS",
-   "kind": "event",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://www.cornesmotors.com/news/cornesracing_trackday_2026",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "ebda7074126d",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-27",
-   "title": "貸切予約 受付中（7日前まで）",
-   "kind": "open",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "b5d8d8f5468c",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-28",
-   "title": "ライセンス講習 設定日（CL）",
-   "kind": "open",
-   "cls": "CL",
-   "url": "https://autopolis.jp/ap/member/introduction/#license",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "2f0fdd60e3d3",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-28",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "79a8b43b4a31",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-28",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": "✕",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "3041535135c7",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-28",
-   "title": "モタード（1日）",
-   "kind": "free",
-   "cls": "モタード（1日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "7a41081310ca",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-28",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 6,
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "543e89456101",
@@ -7608,177 +4696,6 @@
    "source": "autopolis.jp/spa/calender"
   },
   {
-   "id": "160c20bfbf5f",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-28",
-   "title": "貸切",
-   "kind": "private",
-   "start": "09:00",
-   "end": "12:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "0cd08898e987",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-28",
-   "title": "S3",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "c7ab3593cc60",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-28",
-   "title": "S2",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "5b08bf2212bd",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-28",
-   "title": "13:00-17:00 走行会",
-   "kind": "event",
-   "start": "10:00",
-   "end": "17:00",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "ac229dcfe14f",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-28",
-   "title": "S1",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "S1",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "01829163ceb3",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-28",
-   "title": "S3",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "50ec59d90d10",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-28",
-   "title": "S2",
-   "kind": "free",
-   "start": "11:00",
-   "end": "11:30",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "6afaf17a9e54",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-28",
-   "title": "S1",
-   "kind": "free",
-   "start": "11:30",
-   "end": "12:00",
-   "cls": "S1",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "8505717ee7f3",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-28",
-   "title": "体験走行",
-   "kind": "trial",
-   "start": "12:00",
-   "end": "12:30",
-   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "11e9b31fd319",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-28",
-   "title": "貸切",
-   "kind": "private",
-   "start": "13:00",
-   "end": "16:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "908319dbf437",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-28",
-   "title": "エンジョイライディングスクール（詳しくはRSGにお問い合わせください。）",
-   "kind": "school",
-   "start": "13:00",
-   "end": "17:00",
-   "vehicle": "bike",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2025/04/572/",
-   "source": "ms-event"
-  },
-  {
-   "id": "00e637a81e82",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-29",
-   "title": "ライセンス講習 設定日（CL）",
-   "kind": "open",
-   "cls": "CL",
-   "url": "https://autopolis.jp/ap/member/introduction/#license",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "5ae01c0d5bfd",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-11-29",
-   "title": "ドリームSundayレース R-4",
-   "kind": "race",
-   "vehicle": "bike",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2023/12/189/",
-   "source": "ms-event"
-  },
-  {
    "id": "e42cb326cef7",
    "venue": "spa",
    "course": "onroad",
@@ -7788,176 +4705,6 @@
    "vehicle": "bike",
    "url": "https://autopolis.jp/spa/entry/bike/circuit-run-festa/",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "8d55fa7f94fe",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-29",
-   "title": "2S",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "2S",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "edcf490c81af",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-29",
-   "title": "オートランド走行会",
-   "kind": "event",
-   "start": "09:00",
-   "end": "12:00",
-   "url": "http://al-kuma.com/publics/index/25/",
-   "source": "ms-event"
-  },
-  {
-   "id": "cd6fa7d0af0a",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-29",
-   "title": "2B",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "9145526d4769",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-29",
-   "title": "2S",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "2S",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "0139f49d57d9",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-29",
-   "title": "WAKO'S 九州DRIFT★League",
-   "kind": "race",
-   "start": "10:00",
-   "end": "17:00",
-   "vehicle": "car",
-   "url": "https://www.kazupower.com/event1.html",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "ea47f3b484a5",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-29",
-   "title": "2B",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "bb048425e407",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-29",
-   "title": "2S",
-   "kind": "free",
-   "start": "11:00",
-   "end": "11:30",
-   "cls": "2S",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "ca467654e0b9",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-29",
-   "title": "2B",
-   "kind": "free",
-   "start": "11:30",
-   "end": "12:00",
-   "cls": "2B",
-   "vehicle": "bike",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "5c4b8f12dd0f",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-29",
-   "title": "体験走行",
-   "kind": "trial",
-   "start": "12:00",
-   "end": "12:30",
-   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "95b86420da2f",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-29",
-   "title": "うかれ亭走行会",
-   "kind": "event",
-   "start": "13:00",
-   "end": "16:00",
-   "url": "https://ukaretei.net/",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "0accfe8a2ef7",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-29",
-   "title": "コースクリア",
-   "kind": "closed",
-   "start": "13:00",
-   "end": "14:00",
-   "source": "ms-event"
-  },
-  {
-   "id": "3c339ab14d57",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-11-29",
-   "title": "なかよし走行会",
-   "kind": "event",
-   "start": "14:00",
-   "end": "17:00",
-   "url": "https://libroad.jp/circuit/",
-   "source": "ms-event"
-  },
-  {
-   "id": "a1f477dff550",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-11-30",
-   "title": "施設クローズ 場内入場できません",
-   "kind": "closed",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "fe55f3e0c14a",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-11-30",
-   "title": "施設クローズ 場内入場できません",
-   "kind": "closed",
-   "source": "autopolis.jp"
   },
   {
    "id": "a335cb96b511",
@@ -8338,26 +5085,6 @@
    "end": "17:00",
    "cls": "MQ",
    "vehicle": "bike",
-   "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "2dddbe062bcb",
-   "venue": "spa",
-   "course": "onroad",
-   "date": "2026-12-03",
-   "title": "ライセンス講習 予約可",
-   "kind": "open",
-   "url": "https://autopolis.jp/spa/member/introduction/",
-   "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "3e5c649a1d98",
-   "venue": "spa",
-   "course": "onroad",
-   "date": "2026-12-03",
-   "title": "体験走行 可",
-   "kind": "trial",
-   "url": "https://autopolis.jp/spa/entry/trial-run/",
    "source": "autopolis.jp/spa"
   },
   {
@@ -17071,58 +13798,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "c18fc20c8b68",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-16",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "c9ca61b23c6f",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-16",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "6535ed84e520",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-16",
-   "title": "モタード（1日）",
-   "kind": "free",
-   "cls": "モタード（1日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "ea77eb1cebfc",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-16",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 10,
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "dd9f029ea787",
