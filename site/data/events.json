@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T18:44:55+09:00",
- "today": "2026-12-01",
+ "generated_at": "2026-12-03T01:35:56+09:00",
+ "today": "2026-12-03",
  "venues": {
   "hsr": {
    "name": "HSR九州",
@@ -188,7 +188,7 @@
    "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/",
    "ok": true,
    "count": 121,
-   "note": "12月(2026-11-29更新)、1月(調整中)、2月(調整中)"
+   "note": "12月(2026-12-02更新)、1月(調整中)、2月(調整中)"
   },
   {
    "venue": "ap",
@@ -4921,17 +4921,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "92db5738d5ff",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-02",
-   "title": "貸切",
-   "kind": "private",
-   "start": "13:00",
-   "end": "16:00",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "95ecbf5bfe10",
    "venue": "spa",
    "course": "onroad",
@@ -4969,6 +4958,17 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "c64d5a6db08a",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2026-12-02",
+   "title": "貸切",
+   "kind": "private",
+   "start": "14:00",
+   "end": "17:00",
+   "source": "autopolis.jp"
   },
   {
    "id": "f48b4f0e88a5",
@@ -5099,6 +5099,17 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "8dc659c4af1a",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2026-12-03",
+   "title": "貸切",
+   "kind": "private",
+   "start": "09:00",
+   "end": "11:00",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "cfd00bef23a4",
    "venue": "spa",
    "course": "onroad",
@@ -5123,17 +5134,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "dcb4edcfdfe4",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-03",
-   "title": "貸切",
-   "kind": "private",
-   "start": "10:00",
-   "end": "12:00",
-   "source": "autopolis.jp"
   },
   {
    "id": "531fe934b395",
@@ -5187,6 +5187,18 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "4f0d2ce14e9e",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2026-12-03",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "11:00",
+   "end": "11:30",
+   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "28e05ce4fae3",
    "venue": "spa",
    "course": "onroad",
@@ -5226,26 +5238,14 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "641a6c51bda0",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-03",
-   "title": "体験走行",
-   "kind": "trial",
-   "start": "12:00",
-   "end": "12:30",
-   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "a944ac6329b1",
+   "id": "c64775ca8a9b",
    "venue": "ap",
    "course": "racing",
    "date": "2026-12-03",
    "title": "貸切",
    "kind": "private",
-   "start": "13:00",
-   "end": "16:00",
+   "start": "12:00",
+   "end": "14:00",
    "source": "autopolis.jp"
   },
   {
