@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T01:35:56+09:00",
- "today": "2026-12-03",
+ "generated_at": "2026-12-04T05:53:11+09:00",
+ "today": "2026-12-04",
  "venues": {
   "hsr": {
    "name": "HSR九州",
@@ -124,7 +124,7 @@
    "label": "2027年1月 走行スケジュール",
    "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream",
    "ok": true,
-   "count": 13,
+   "count": 15,
    "note": null
   },
   {
@@ -13884,6 +13884,32 @@
    "url": "https://autopolis.jp/ap/entry/car/holiday-runrun/",
    "note": "主催: オートポリス",
    "source": "autopolis.jp/entry"
+  },
+  {
+   "id": "d0322c7a4977",
+   "venue": "hsr",
+   "course": "dream",
+   "date": "2027-01-30",
+   "title": "ミニバイク(半日)",
+   "kind": "free",
+   "cls": "ミニバイク(半日)",
+   "vehicle": "bike",
+   "remain": "◯",
+   "price": 3300,
+   "source": "ms-event"
+  },
+  {
+   "id": "b3675d861aa2",
+   "venue": "hsr",
+   "course": "dream",
+   "date": "2027-01-30",
+   "title": "モタード（半日）",
+   "kind": "free",
+   "cls": "モタード（半日）",
+   "vehicle": "bike",
+   "remain": 10,
+   "price": 3300,
+   "source": "ms-event"
   },
   {
    "id": "d787a349f79e",
