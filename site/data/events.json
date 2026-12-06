@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T11:47:13+09:00",
- "today": "2026-12-05",
+ "generated_at": "2026-12-06T11:05:11+09:00",
+ "today": "2026-12-06",
  "venues": {
   "hsr": {
    "name": "HSR九州",
@@ -187,8 +187,8 @@
    "label": "コーススケジュール",
    "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/",
    "ok": true,
-   "count": 121,
-   "note": "12月(2026-12-02更新)、1月(調整中)、2月(調整中)"
+   "count": 120,
+   "note": "12月(2026-12-05更新)、1月(調整中)、2月(調整中)"
   },
   {
    "venue": "ap",
@@ -197,7 +197,7 @@
    "url": "https://autopolis.jp/ap/member/sports-run/lakeside-course-schedule/",
    "ok": true,
    "count": 31,
-   "note": "12月(2026-11-28更新)、1月(調整中)、2月(調整中)"
+   "note": "12月(2026-12-05更新)、1月(調整中)、2月(調整中)"
   },
   {
    "venue": "ap",
@@ -205,7 +205,7 @@
    "label": "4輪走行会一覧",
    "url": "https://autopolis.jp/ap/entry/car/",
    "ok": true,
-   "count": 15,
+   "count": 11,
    "note": null
   },
   {
@@ -5745,39 +5745,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "85baef40f673",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-05",
-   "title": "エイトリアンカップ in オートポリス4th",
-   "kind": "race",
-   "vehicle": "car",
-   "url": "https://8cup-rst.jimdofree.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E9%96%8B%E5%82%AC%E6%A1%88%E5%86%85/2026%E5%B9%B4/2026-12-5-%E3%82%A8%E3%82%A4%E3%83%88%E3%83%AA%E3%82%A2%E3%83%B3%E3%82%AB%E3%83%83%E3%83%97inap-4th/",
-   "source": "autopolis.jp/entry"
-  },
-  {
-   "id": "50467d4e5cb0",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-05",
-   "title": "フィールドシップ走行会",
-   "kind": "event",
-   "vehicle": "car",
-   "url": "https://www.fieldship.jp/event.html",
-   "source": "autopolis.jp/entry"
-  },
-  {
-   "id": "d019b0b1f196",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-05",
-   "title": "第7回みんダラinオートポリス",
-   "kind": "event",
-   "vehicle": "car",
-   "url": "https://minkara.carview.co.jp/calendar/90907/",
-   "source": "autopolis.jp/entry"
-  },
-  {
    "id": "d412a954ffd1",
    "venue": "hsr",
    "course": "dream",
@@ -6196,7 +6163,7 @@
    "end": "15:00",
    "cls": "4",
    "vehicle": "car",
-   "remain": "◯",
+   "remain": "✕",
    "price": 4950,
    "source": "ms-event"
   },
@@ -6292,7 +6259,7 @@
    "end": "16:30",
    "cls": "4",
    "vehicle": "car",
-   "remain": "◯",
+   "remain": 8,
    "price": 4950,
    "source": "ms-event"
   },
@@ -6363,6 +6330,29 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "b3caa6f66213",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2026-12-06",
+   "title": "IMPACT走行会 ※悪天候が予想されるため中止",
+   "kind": "closed",
+   "url": "http://www.impact-r.net/",
+   "note": "ゲートオープン 06:00",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "c8f921ff2875",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2026-12-06",
+   "title": "IMPACT走行会 （中止）",
+   "kind": "event",
+   "vehicle": "car",
+   "url": "http://www.impact-r.net/",
+   "note": "主催: 巌流塾",
+   "source": "autopolis.jp/entry"
+  },
+  {
    "id": "abe3b9aa0d4b",
    "venue": "hsr",
    "course": "circuit",
@@ -6407,42 +6397,16 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "7acf9d6a530f",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-06",
-   "title": "IMPACT走行会",
-   "kind": "event",
-   "start": "09:00",
-   "end": "16:30",
-   "url": "http://www.impact-r.net/",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "3fa8bb510972",
+   "id": "320791992935",
    "venue": "ap",
    "course": "lakeside",
    "date": "2026-12-06",
-   "title": "愉快な仲間達ドリフト走行会",
+   "title": "愉快な仲間達ドリフト走行会 （12/19に延期）",
    "kind": "event",
    "start": "10:00",
    "end": "17:00",
    "vehicle": "car",
    "url": "http://garagewaizu-nce-buttobi.net/",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "69926a17d4c4",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-06",
-   "title": "CL 講習日",
-   "kind": "school",
-   "start": "16:30",
-   "end": "17:00",
-   "url": "https://autopolis.jp/ap/member/introduction/#license",
    "note": "ゲートオープン 06:00",
    "source": "autopolis.jp"
   },
@@ -9556,15 +9520,17 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "3306cbcfab07",
+   "id": "3a316a62002b",
    "venue": "ap",
    "course": "lakeside",
    "date": "2026-12-19",
-   "title": "貸切予約 受付中（7日前まで）",
-   "kind": "open",
+   "title": "愉快な仲間達ドリフト走行会",
+   "kind": "event",
    "start": "10:00",
    "end": "17:00",
-   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
+   "vehicle": "car",
+   "url": "http://garagewaizu-nce-buttobi.net/",
+   "note": "ゲートオープン 06:00",
    "source": "autopolis.jp"
   },
   {
