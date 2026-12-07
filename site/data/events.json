@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T11:05:11+09:00",
- "today": "2026-12-06",
+ "generated_at": "2026-12-07T11:17:05+09:00",
+ "today": "2026-12-07",
  "venues": {
   "hsr": {
    "name": "HSR九州",
@@ -187,8 +187,8 @@
    "label": "コーススケジュール",
    "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/",
    "ok": true,
-   "count": 120,
-   "note": "12月(2026-12-05更新)、1月(調整中)、2月(調整中)"
+   "count": 111,
+   "note": "12月(2026-12-06更新)、1月(調整中)、2月(調整中)"
   },
   {
    "venue": "ap",
@@ -205,7 +205,7 @@
    "label": "4輪走行会一覧",
    "url": "https://autopolis.jp/ap/entry/car/",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "note": null
   },
   {
@@ -6341,18 +6341,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "c8f921ff2875",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-06",
-   "title": "IMPACT走行会 （中止）",
-   "kind": "event",
-   "vehicle": "car",
-   "url": "http://www.impact-r.net/",
-   "note": "主催: 巌流塾",
-   "source": "autopolis.jp/entry"
-  },
-  {
    "id": "abe3b9aa0d4b",
    "venue": "hsr",
    "course": "circuit",
@@ -6411,6 +6399,26 @@
    "source": "autopolis.jp"
   },
   {
+   "id": "e104bcb45991",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2026-12-07",
+   "title": "コースカメラ等機器の点検のため、スポーツ走行等を中止いたします。",
+   "kind": "closed",
+   "note": "ゲートオープン 06:00",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "eb7ad42fc65c",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2026-12-07",
+   "title": "コースカメラ等機器の点検のため、スポーツ走行等を中止いたします。",
+   "kind": "closed",
+   "note": "ゲートオープン 06:00",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "44fa0935a6ab",
    "venue": "spa",
    "course": "onroad",
@@ -6427,141 +6435,6 @@
    "title": "定休日",
    "kind": "closed",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "0c58c5af73f1",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-07",
-   "title": "貸切",
-   "kind": "private",
-   "start": "09:30",
-   "end": "10:30",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "bf625e3f6bd3",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-12-07",
-   "title": "貸切予約 受付中（7日前まで）",
-   "kind": "open",
-   "start": "10:00",
-   "end": "17:00",
-   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "6849325e1f47",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-07",
-   "title": "4TN",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "4TN",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "f159466193e1",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-07",
-   "title": "貸切",
-   "kind": "private",
-   "start": "11:00",
-   "end": "12:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "33bd7fc830c0",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-07",
-   "title": "体験走行",
-   "kind": "trial",
-   "start": "12:00",
-   "end": "12:30",
-   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "9be0430322a4",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-07",
-   "title": "貸切",
-   "kind": "private",
-   "start": "13:00",
-   "end": "14:00",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "11035c43cde8",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-07",
-   "title": "4F",
-   "kind": "free",
-   "start": "14:00",
-   "end": "14:30",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "27b8ed12fba7",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-07",
-   "title": "4TN",
-   "kind": "free",
-   "start": "14:30",
-   "end": "15:00",
-   "cls": "4TN",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "0546f8628a0a",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-07",
-   "title": "4F",
-   "kind": "free",
-   "start": "15:00",
-   "end": "15:30",
-   "cls": "4F",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "521505e56367",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-07",
-   "title": "4TN",
-   "kind": "free",
-   "start": "15:30",
-   "end": "16:00",
-   "cls": "4TN",
-   "vehicle": "car",
-   "source": "autopolis.jp"
-  },
-  {
-   "id": "8b2014442935",
-   "venue": "ap",
-   "course": "racing",
-   "date": "2026-12-07",
-   "title": "PIT予約 CL 講習日",
-   "kind": "school",
-   "start": "16:00",
-   "end": "17:00",
-   "url": "https://www1.ms-event.net/apweb/user/?a=timesc.timesc_list&sel_course=pit",
-   "note": "ゲートオープン 06:00",
-   "source": "autopolis.jp"
   },
   {
    "id": "288ab4ce0756",
