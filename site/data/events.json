@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T15:59:48+09:00",
- "today": "2026-12-08",
+ "generated_at": "2026-12-09T14:20:34+09:00",
+ "today": "2026-12-09",
  "venues": {
   "hsr": {
    "name": "HSR九州",
@@ -6664,7 +6664,7 @@
    "kind": "free",
    "cls": "モタード（半日）",
    "vehicle": "bike",
-   "remain": 10,
+   "remain": 9,
    "price": 3300,
    "source": "ms-event"
   },
@@ -7979,12 +7979,13 @@
    "source": "ms-event"
   },
   {
-   "id": "504d8e8852c6",
+   "id": "47e447f12f43",
    "venue": "hsr",
    "course": "dream",
    "date": "2026-12-13",
-   "title": "コースクローズ",
-   "kind": "closed",
+   "title": "臨時 クルマでEnjoy-training",
+   "kind": "event",
+   "vehicle": "car",
    "source": "ms-event"
   },
   {
@@ -10247,6 +10248,7 @@
    "title": "エンジョイ4時間耐久レース（詳しくはRSGにお問い合わせください。）",
    "kind": "race",
    "vehicle": "bike",
+   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2025/12/745/",
    "source": "ms-event"
   },
   {
