@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T17:59:46+09:00",
- "today": "2026-12-13",
+ "generated_at": "2026-12-14T18:23:04+09:00",
+ "today": "2026-12-14",
  "venues": {
   "hsr": {
    "name": "HSR九州",
@@ -77,73 +77,73 @@
    "venue": "hsr",
    "course": "circuit",
    "label": "2026年12月 走行スケジュール",
-   "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit",
-   "ok": true,
-   "count": 33,
-   "note": null
+   "url": "https://www1.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit&sel_year=2026&sel_mon=12",
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit&sel_year=2026&sel_mon=12"
   },
   {
    "venue": "hsr",
    "course": "circuit",
    "label": "2027年1月 走行スケジュール",
-   "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit",
-   "ok": true,
+   "url": "https://www1.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit&sel_year=2027&sel_mon=1",
+   "ok": false,
    "count": 0,
-   "note": "未公開"
+   "note": "403 Client Error: Forbidden for url: https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit&sel_year=2027&sel_mon=1"
   },
   {
    "venue": "hsr",
    "course": "circuit",
    "label": "2027年2月 走行スケジュール",
-   "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit",
-   "ok": true,
+   "url": "https://www1.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit&sel_year=2027&sel_mon=2",
+   "ok": false,
    "count": 0,
-   "note": "未公開"
+   "note": "403 Client Error: Forbidden for url: https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit&sel_year=2027&sel_mon=2"
   },
   {
    "venue": "hsr",
    "course": "circuit",
    "label": "2027年3月 走行スケジュール",
-   "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit",
-   "ok": true,
+   "url": "https://www1.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit&sel_year=2027&sel_mon=3",
+   "ok": false,
    "count": 0,
-   "note": "未公開"
+   "note": "403 Client Error: Forbidden for url: https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=circuit&sel_year=2027&sel_mon=3"
   },
   {
    "venue": "hsr",
    "course": "dream",
    "label": "2026年12月 走行スケジュール",
-   "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream",
-   "ok": true,
-   "count": 12,
-   "note": null
+   "url": "https://www1.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream&sel_year=2026&sel_mon=12",
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream&sel_year=2026&sel_mon=12"
   },
   {
    "venue": "hsr",
    "course": "dream",
    "label": "2027年1月 走行スケジュール",
-   "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream",
-   "ok": true,
-   "count": 15,
-   "note": null
+   "url": "https://www1.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream&sel_year=2027&sel_mon=1",
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream&sel_year=2027&sel_mon=1"
   },
   {
    "venue": "hsr",
    "course": "dream",
    "label": "2027年2月 走行スケジュール",
-   "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream",
-   "ok": true,
-   "count": 22,
-   "note": null
+   "url": "https://www1.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream&sel_year=2027&sel_mon=2",
+   "ok": false,
+   "count": 0,
+   "note": "403 Client Error: Forbidden for url: https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream&sel_year=2027&sel_mon=2"
   },
   {
    "venue": "hsr",
    "course": "dream",
    "label": "2027年3月 走行スケジュール",
-   "url": "https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream",
-   "ok": true,
+   "url": "https://www1.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream&sel_year=2027&sel_mon=3",
+   "ok": false,
    "count": 0,
-   "note": "未公開"
+   "note": "403 Client Error: Forbidden for url: https://www.ms-event.net/hsrweb/user/?a=timesc.timesc_list&sel_course=dream&sel_year=2027&sel_mon=3"
   },
   {
    "venue": "hsr",
@@ -5745,16 +5745,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "d412a954ffd1",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-12-05",
-   "title": "貸切",
-   "kind": "private",
-   "url": "https://cleib9012.com/",
-   "source": "ms-event"
-  },
-  {
    "id": "04ef86b3d595",
    "venue": "spa",
    "course": "onroad",
@@ -5799,21 +5789,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "6b53f9739f8d",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "F",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "84a616bd9b95",
    "venue": "spa",
    "course": "onroad",
@@ -5841,21 +5816,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "c02cbc963248",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "S3",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "9f3585f919e1",
    "venue": "spa",
    "course": "onroad",
@@ -5879,21 +5839,6 @@
    "end": "17:00",
    "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
    "source": "autopolis.jp"
-  },
-  {
-   "id": "d0c2297ec894",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "S2",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "39e3b2bc5096",
@@ -5922,21 +5867,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "86f40bec80d4",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "F",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "cee6d8ab809a",
    "venue": "spa",
    "course": "onroad",
@@ -5948,21 +5878,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "47137cdfb289",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "S3",
-   "kind": "free",
-   "start": "11:00",
-   "end": "11:30",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "8984a7444dfd",
@@ -5989,21 +5904,6 @@
    "cls": "B",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "440b532e60ba",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "S2",
-   "kind": "free",
-   "start": "11:30",
-   "end": "12:00",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "cb6d51d84173",
@@ -6044,21 +5944,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "c0e4e90a985d",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "4D",
-   "kind": "free",
-   "start": "13:00",
-   "end": "13:30",
-   "cls": "4D",
-   "vehicle": "car",
-   "remain": "◯",
-   "price": 4950,
-   "source": "ms-event"
-  },
-  {
    "id": "0cc7e052b655",
    "venue": "spa",
    "course": "onroad",
@@ -6085,20 +5970,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "351a8633f251",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "R",
-   "kind": "free",
-   "start": "13:30",
-   "end": "14:00",
-   "cls": "R",
-   "remain": "◯",
-   "price": 4950,
-   "source": "ms-event"
-  },
-  {
    "id": "76a23afb03cf",
    "venue": "spa",
    "course": "onroad",
@@ -6110,21 +5981,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "0e23df78a7ee",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "K",
-   "kind": "free",
-   "start": "14:00",
-   "end": "14:30",
-   "cls": "K",
-   "vehicle": "kart",
-   "remain": "◯",
-   "price": 4950,
-   "source": "ms-event"
   },
   {
    "id": "271f29465b5d",
@@ -6153,21 +6009,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "2de6e9eb10df",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "4",
-   "kind": "free",
-   "start": "14:30",
-   "end": "15:00",
-   "cls": "4",
-   "vehicle": "car",
-   "remain": "✕",
-   "price": 4950,
-   "source": "ms-event"
-  },
-  {
    "id": "579cf70aa0cb",
    "venue": "spa",
    "course": "onroad",
@@ -6179,20 +6020,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "6be9003afe77",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "R",
-   "kind": "free",
-   "start": "15:00",
-   "end": "15:30",
-   "cls": "R",
-   "remain": "◯",
-   "price": 4950,
-   "source": "ms-event"
   },
   {
    "id": "3573f0cb5e94",
@@ -6221,21 +6048,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "35b9d1ed81e0",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "K",
-   "kind": "free",
-   "start": "15:30",
-   "end": "16:00",
-   "cls": "K",
-   "vehicle": "kart",
-   "remain": "◯",
-   "price": 4950,
-   "source": "ms-event"
-  },
-  {
    "id": "d6d524e70662",
    "venue": "spa",
    "course": "onroad",
@@ -6247,21 +6059,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "d967826a17cd",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "4",
-   "kind": "free",
-   "start": "16:00",
-   "end": "16:30",
-   "cls": "4",
-   "vehicle": "car",
-   "remain": 8,
-   "price": 4950,
-   "source": "ms-event"
   },
   {
    "id": "ddda1dbc61ba",
@@ -6303,20 +6100,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "0ba84507654b",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-05",
-   "title": "R",
-   "kind": "free",
-   "start": "16:30",
-   "end": "17:00",
-   "cls": "R",
-   "remain": "◯",
-   "price": 4950,
-   "source": "ms-event"
-  },
-  {
    "id": "c2012eb25ed6",
    "venue": "spa",
    "course": "onroad",
@@ -6339,28 +6122,6 @@
    "url": "http://www.impact-r.net/",
    "note": "ゲートオープン 06:00",
    "source": "autopolis.jp"
-  },
-  {
-   "id": "abe3b9aa0d4b",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-06",
-   "title": "EMZ軽カー耐久レーシングゲーム",
-   "kind": "race",
-   "vehicle": "car",
-   "url": "http://www.emzsports.com/",
-   "source": "ms-event"
-  },
-  {
-   "id": "34c64193463b",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-12-06",
-   "title": "モタードSunday耐久レース",
-   "kind": "race",
-   "vehicle": "bike",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2023/12/187/",
-   "source": "ms-event"
   },
   {
    "id": "3112d757620e",
@@ -6615,58 +6376,6 @@
    "title": "定休日",
    "kind": "closed",
    "source": "autopolis.jp"
-  },
-  {
-   "id": "747c4479a983",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-12-09",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "24d54d233cc5",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-12-09",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "8ddee901dc9a",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-12-09",
-   "title": "モタード（1日）",
-   "kind": "free",
-   "cls": "モタード（1日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "4b8c542be61d",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-12-09",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 9,
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "d17a15533820",
@@ -7269,15 +6978,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "489dad117f7a",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-11",
-   "title": "superドリームSunday８時間耐久レース特別練習会",
-   "kind": "event",
-   "source": "ms-event"
-  },
-  {
    "id": "3cee95675a6d",
    "venue": "spa",
    "course": "onroad",
@@ -7626,25 +7326,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "b789b8eb4186",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-12",
-   "title": "superドリームSunday8時間耐久レース 予選",
-   "kind": "race",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2023/12/152/",
-   "source": "ms-event"
-  },
-  {
-   "id": "8bdc2c5e1436",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-12-12",
-   "title": "コースクローズ",
-   "kind": "closed",
-   "source": "ms-event"
-  },
-  {
    "id": "18ab0a1a522f",
    "venue": "spa",
    "course": "onroad",
@@ -7957,26 +7638,6 @@
    "cls": "CL",
    "url": "https://autopolis.jp/ap/member/introduction/#license",
    "source": "autopolis.jp"
-  },
-  {
-   "id": "cdad204d393f",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-13",
-   "title": "superドリームSunday8時間耐久レース 決勝",
-   "kind": "race",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2023/12/152/",
-   "source": "ms-event"
-  },
-  {
-   "id": "47e447f12f43",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-12-13",
-   "title": "臨時 クルマでEnjoy-training",
-   "kind": "event",
-   "vehicle": "car",
-   "source": "ms-event"
   },
   {
    "id": "adf9e6ceefeb",
@@ -8422,15 +8083,6 @@
    "kind": "closed",
    "note": "ゲートオープン 06:00",
    "source": "autopolis.jp"
-  },
-  {
-   "id": "6866e96e092a",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-12-16",
-   "title": "貸切",
-   "kind": "private",
-   "source": "ms-event"
   },
   {
    "id": "2da07f5f0a82",
@@ -9038,17 +8690,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "4de9312a2c4e",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-12-18",
-   "title": "GRガレージ",
-   "kind": "event",
-   "vehicle": "car",
-   "url": "https://toyota.jp/gr/garage/kumamotochuou/",
-   "source": "ms-event"
-  },
-  {
    "id": "4d70bdeffaad",
    "venue": "spa",
    "course": "onroad",
@@ -9505,17 +9146,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "cebbb30edfee",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-12-19",
-   "title": "GRガレージ",
-   "kind": "event",
-   "vehicle": "car",
-   "url": "https://toyota.jp/gr/garage/kumamotochuou/",
-   "source": "ms-event"
-  },
-  {
    "id": "702d50940c2f",
    "venue": "spa",
    "course": "onroad",
@@ -9560,21 +9190,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "19a1905b8a78",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "F",
-   "kind": "free",
-   "start": "09:00",
-   "end": "09:30",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "b4d12466801e",
    "venue": "spa",
    "course": "onroad",
@@ -9599,21 +9214,6 @@
    "cls": "4TN-A",
    "vehicle": "car",
    "source": "autopolis.jp"
-  },
-  {
-   "id": "bc093b020e6c",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "S3",
-   "kind": "free",
-   "start": "09:30",
-   "end": "10:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "c7826aee2d4f",
@@ -9656,21 +9256,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "a3a292bac929",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "S2",
-   "kind": "free",
-   "start": "10:00",
-   "end": "10:30",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "e5b14cbe58ef",
    "venue": "spa",
    "course": "onroad",
@@ -9710,21 +9295,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "9b0c063133f2",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "F",
-   "kind": "free",
-   "start": "10:30",
-   "end": "11:00",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "24007ba55aa7",
    "venue": "spa",
    "course": "onroad",
@@ -9749,21 +9319,6 @@
    "cls": "4TN-A",
    "vehicle": "car",
    "source": "autopolis.jp"
-  },
-  {
-   "id": "60425b5c5008",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "S3",
-   "kind": "free",
-   "start": "11:00",
-   "end": "11:30",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "44502ed5c629",
@@ -9805,21 +9360,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "dd391b67120a",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "S2",
-   "kind": "free",
-   "start": "11:30",
-   "end": "12:00",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "4cbd4ec8000d",
    "venue": "spa",
    "course": "onroad",
@@ -9856,21 +9396,6 @@
    "cls": "4TN-B",
    "vehicle": "car",
    "source": "autopolis.jp"
-  },
-  {
-   "id": "38da8a3dcedd",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "F",
-   "kind": "free",
-   "start": "13:00",
-   "end": "13:30",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "9ad09f293478",
@@ -9912,21 +9437,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "971c128e24a6",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "S3",
-   "kind": "free",
-   "start": "13:30",
-   "end": "14:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "3189cb2f7f7e",
    "venue": "spa",
    "course": "onroad",
@@ -9951,21 +9461,6 @@
    "cls": "4F",
    "vehicle": "car",
    "source": "autopolis.jp"
-  },
-  {
-   "id": "9154eca11ed1",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "S2",
-   "kind": "free",
-   "start": "14:00",
-   "end": "14:30",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "1aa476ae387f",
@@ -10007,21 +9502,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "724b1c2aa20e",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "F",
-   "kind": "free",
-   "start": "14:30",
-   "end": "15:00",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "111cb6290391",
    "venue": "spa",
    "course": "onroad",
@@ -10046,21 +9526,6 @@
    "cls": "4TN-A",
    "vehicle": "car",
    "source": "autopolis.jp"
-  },
-  {
-   "id": "eafbc100ce8c",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "S3",
-   "kind": "free",
-   "start": "15:00",
-   "end": "15:30",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "30be6026047f",
@@ -10102,21 +9567,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "bbf3cd68ab3b",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "S2",
-   "kind": "free",
-   "start": "15:30",
-   "end": "16:00",
-   "cls": "S2",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "959205eca52b",
    "venue": "spa",
    "course": "onroad",
@@ -10140,21 +9590,6 @@
    "end": "17:00",
    "url": "https://autopolis.jp/ap/wp-content/uploads/2026/11/2026_taiken_winter.pdf",
    "source": "autopolis.jp"
-  },
-  {
-   "id": "9f0977318ec9",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "F",
-   "kind": "free",
-   "start": "16:00",
-   "end": "16:30",
-   "cls": "F",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "acd15d7823ce",
@@ -10183,21 +9618,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "dd933d432304",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-19",
-   "title": "S3",
-   "kind": "free",
-   "start": "16:30",
-   "end": "17:00",
-   "cls": "S3",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "078a61637baa",
    "venue": "spa",
    "course": "onroad",
@@ -10219,28 +9639,6 @@
    "kind": "closed",
    "note": "ゲートオープン 08:30",
    "source": "autopolis.jp"
-  },
-  {
-   "id": "7b21f57a3c22",
-   "venue": "hsr",
-   "course": "circuit",
-   "date": "2026-12-20",
-   "title": "エンジョイ4時間耐久レース（詳しくはRSGにお問い合わせください。）",
-   "kind": "race",
-   "vehicle": "bike",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2025/12/745/",
-   "source": "ms-event"
-  },
-  {
-   "id": "a996687b3622",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2026-12-20",
-   "title": "クルマでEnjoy R-7",
-   "kind": "event",
-   "vehicle": "car",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2023/12/192/",
-   "source": "ms-event"
   },
   {
    "id": "19d790df3cd2",
@@ -12337,15 +11735,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "e06e13269314",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-09",
-   "title": "コースクローズ",
-   "kind": "closed",
-   "source": "ms-event"
-  },
-  {
    "id": "276dc6a29f79",
    "venue": "spa",
    "course": "onroad",
@@ -12635,19 +12024,6 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "d449cc9ca949",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-10",
-   "title": "ミニバイク新春感謝デー(1日）",
-   "kind": "free",
-   "cls": "ミニバイク新春感謝デー(1日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "9100386ea4c4",
@@ -12951,19 +12327,6 @@
    "url": "https://autopolis.jp/ap/entry/car/holiday-challenge/",
    "note": "主催: オートポリス",
    "source": "autopolis.jp/entry"
-  },
-  {
-   "id": "ad5a917570ea",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-11",
-   "title": "モタード新春感謝デー（1日）",
-   "kind": "free",
-   "cls": "モタード新春感謝デー（1日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
   },
   {
    "id": "3c07c3148003",
@@ -13875,69 +13238,6 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "dd9f029ea787",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-17",
-   "title": "クルマでEnjoy新春感謝デー",
-   "kind": "event",
-   "vehicle": "car",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2023/12/192/",
-   "source": "ms-event"
-  },
-  {
-   "id": "25c3fd42e8b8",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-23",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "49604aba4a9d",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-23",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "d5dc616fc8fc",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-23",
-   "title": "モタード（1日）",
-   "kind": "free",
-   "cls": "モタード（1日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "d731c3725dbf",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-23",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 10,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
    "id": "86d721f223e0",
    "venue": "ap",
    "course": "lakeside",
@@ -13962,43 +13262,6 @@
    "source": "autopolis.jp/entry"
   },
   {
-   "id": "d0322c7a4977",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-30",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "b3675d861aa2",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-30",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 10,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "d787a349f79e",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-30",
-   "title": "貸切",
-   "kind": "private",
-   "start": "13:00",
-   "end": "17:00",
-   "source": "ms-event"
-  },
-  {
    "id": "d09c21841b0d",
    "venue": "ap",
    "course": "racing",
@@ -14009,331 +13272,6 @@
    "url": "https://autopolis.jp/ap/wp-content/uploads/2026/11/2027_super_lap_an_fin.pdf",
    "note": "主催: オートポリス",
    "source": "autopolis.jp/entry"
-  },
-  {
-   "id": "1785b75270e4",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-31",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "83dc37c98b4c",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-31",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "50cb1c2d2656",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-31",
-   "title": "モタード（1日）",
-   "kind": "free",
-   "cls": "モタード（1日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "ff3b2253d95c",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-01-31",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 10,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "2439d70b82f7",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-06",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "ef03acb384f7",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-06",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "1e35894fffd8",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-06",
-   "title": "モタードのみ（１日）",
-   "kind": "free",
-   "cls": "モタードのみ（１日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "bed4f6421963",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-06",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 10,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "8ee63619f192",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-07",
-   "title": "クルマでEnjoy-training①",
-   "kind": "event",
-   "vehicle": "car",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2023/12/192/",
-   "source": "ms-event"
-  },
-  {
-   "id": "a3d396cf1336",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-11",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "0dd7b81d209b",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-11",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "51e0b4d3fc07",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-11",
-   "title": "モタード（1日）",
-   "kind": "free",
-   "cls": "モタード（1日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "aca2ced944d6",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-11",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 10,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "94a65753b920",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-13",
-   "title": "二輪館祭り",
-   "kind": "event",
-   "vehicle": "bike",
-   "url": "https://2rinkan.jp/event/2rinkan-festival/",
-   "source": "ms-event"
-  },
-  {
-   "id": "0a7fd0419a6a",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-14",
-   "title": "ヒバリカップ",
-   "kind": "race",
-   "vehicle": "bike",
-   "source": "ms-event"
-  },
-  {
-   "id": "4001ebfef6f8",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-20",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "f18a5c8ab0fd",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-20",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "5ed249bc0b5e",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-20",
-   "title": "モタードのみ（１日）",
-   "kind": "free",
-   "cls": "モタードのみ（１日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "23ba828d8ee4",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-20",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 10,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "e61ff836d200",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-21",
-   "title": "クルマでEnjoy①",
-   "kind": "event",
-   "vehicle": "car",
-   "url": "https://www.rms.co.jp/kumamoto/hsr/event/2023/12/192/",
-   "source": "ms-event"
-  },
-  {
-   "id": "a454dfe8354c",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-23",
-   "title": "ミニバイク(1日)",
-   "kind": "free",
-   "cls": "ミニバイク(1日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "6a74bdee248e",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-23",
-   "title": "ミニバイク(半日)",
-   "kind": "free",
-   "cls": "ミニバイク(半日)",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "cb1ea02d12eb",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-23",
-   "title": "モタードのみ（１日）",
-   "kind": "free",
-   "cls": "モタードのみ（１日）",
-   "vehicle": "bike",
-   "remain": "◯",
-   "price": 4400,
-   "source": "ms-event"
-  },
-  {
-   "id": "c0c3eb447e13",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-23",
-   "title": "モタード（半日）",
-   "kind": "free",
-   "cls": "モタード（半日）",
-   "vehicle": "bike",
-   "remain": 10,
-   "price": 3300,
-   "source": "ms-event"
-  },
-  {
-   "id": "58731acc7f76",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-27",
-   "title": "JMRC練習会",
-   "kind": "event",
-   "vehicle": "bike",
-   "url": "http://www.jmrc-kyushu.gr.jp/",
-   "source": "ms-event"
-  },
-  {
-   "id": "a78798e40498",
-   "venue": "hsr",
-   "course": "dream",
-   "date": "2027-02-28",
-   "title": "JAFジムカーナ大会（CRMC）",
-   "kind": "race",
-   "vehicle": "car",
-   "url": "http://www.jmrc-kyushu.gr.jp/",
-   "source": "ms-event"
   },
   {
    "id": "3bac3367863d",
