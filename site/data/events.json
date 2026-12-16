@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:17:14+09:00",
+ "generated_at": "2026-12-16T18:27:02+09:00",
  "today": "2026-12-16",
  "venues": {
   "hsr": {
@@ -187,8 +187,8 @@
    "label": "コーススケジュール",
    "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/",
    "ok": true,
-   "count": 132,
-   "note": "12月(2026-12-13更新)、1月(調整中)、2月(調整中)"
+   "count": 296,
+   "note": "12月(2026-12-13更新)、1月(2026-12-16更新)、2月(調整中)"
   },
   {
    "venue": "ap",
@@ -196,8 +196,8 @@
    "label": "コーススケジュール",
    "url": "https://autopolis.jp/ap/member/sports-run/lakeside-course-schedule/",
    "ok": true,
-   "count": 31,
-   "note": "12月(2026-12-05更新)、1月(調整中)、2月(調整中)"
+   "count": 62,
+   "note": "12月(2026-12-05更新)、1月(2026-12-16更新)、2月(調整中)"
   },
   {
    "venue": "ap",
@@ -205,7 +205,7 @@
    "label": "4輪走行会一覧",
    "url": "https://autopolis.jp/ap/entry/car/",
    "ok": true,
-   "count": 6,
+   "count": 11,
    "note": null
   },
   {
@@ -8690,6 +8690,17 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "a4e0e0ca9392",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2026-12-18",
+   "title": "走行会",
+   "kind": "event",
+   "vehicle": "car",
+   "note": "主催: LONG VACATION TRAILER HOUSE",
+   "source": "autopolis.jp/entry"
+  },
+  {
    "id": "4d70bdeffaad",
    "venue": "spa",
    "course": "onroad",
@@ -8760,12 +8771,12 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "fc306e378d9e",
+   "id": "bf627114af91",
    "venue": "ap",
    "course": "lakeside",
    "date": "2026-12-18",
-   "title": "未定(仮)",
-   "kind": "event",
+   "title": "終日貸切",
+   "kind": "private",
    "start": "10:00",
    "end": "17:00",
    "note": "ゲートオープン 06:00",
@@ -9905,6 +9916,17 @@
    "title": "定休日",
    "kind": "closed",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "14c4a93daeef",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2026-12-23",
+   "title": "走行会",
+   "kind": "event",
+   "vehicle": "car",
+   "note": "主催: Subakyu Motorsports Club",
+   "source": "autopolis.jp/entry"
   },
   {
    "id": "55cb71cc5ea1",
@@ -11047,6 +11069,24 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "44e20242cd7d",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-01",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "67af70e4958e",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-01",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "72b3a179a391",
    "venue": "spa",
    "course": "onroad",
@@ -11063,6 +11103,24 @@
    "title": "年始休業",
    "kind": "closed",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "2ea3e09c1750",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-02",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "7db7f67a18ec",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-02",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
   },
   {
    "id": "9e1819296054",
@@ -11083,6 +11141,24 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "a29f984c7d3c",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-03",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "03a594ef34f0",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-03",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "6d6aa7f4b2d2",
    "venue": "spa",
    "course": "onroad",
@@ -11099,6 +11175,24 @@
    "title": "年始休業",
    "kind": "closed",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "4a3d353fb723",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-04",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "a9863be51b1c",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-04",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
   },
   {
    "id": "50eb412bdb7d",
@@ -11119,6 +11213,24 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "2064c6ff33d4",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-05",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "9319365463fb",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-05",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "405979c91828",
    "venue": "spa",
    "course": "onroad",
@@ -11137,6 +11249,24 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "b9e53c1c4ddc",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-06",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "558cfdbd8208",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-06",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "5b769298feaa",
    "venue": "spa",
    "course": "onroad",
@@ -11153,6 +11283,26 @@
    "title": "年始休業",
    "kind": "closed",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "7ba11be7604a",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-07",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "2621d96050a2",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-07",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
   },
   {
    "id": "395cd0a18bc8",
@@ -11442,6 +11592,26 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "2c6ef7c02864",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-08",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "10158a98c27b",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-08",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
   },
   {
    "id": "33f15efb8abd",
@@ -11766,6 +11936,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "44b42b0ab4dd",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "4F",
+   "kind": "free",
+   "start": "09:00",
+   "end": "09:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "c86633fd6d0a",
    "venue": "spa",
    "course": "onroad",
@@ -11779,6 +11962,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "e977eb3d84f0",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "09:30",
+   "end": "10:00",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "3287a23cbbcc",
    "venue": "spa",
    "course": "onroad",
@@ -11790,6 +11986,31 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "ac26f643561a",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "10:00",
+   "end": "10:30",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "d3ecb2699eb4",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-09",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
+   "source": "autopolis.jp"
   },
   {
    "id": "a85a52888e2a",
@@ -11818,6 +12039,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "51521737a4f2",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "4F",
+   "kind": "free",
+   "start": "10:30",
+   "end": "11:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "01e2c1db68a4",
    "venue": "spa",
    "course": "onroad",
@@ -11829,6 +12063,19 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "32d60c0222ba",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "11:00",
+   "end": "11:30",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
   },
   {
    "id": "91a3cbf40f6d",
@@ -11857,6 +12104,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "c722f7ca81f4",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "11:30",
+   "end": "12:00",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "58c73fb2763e",
    "venue": "spa",
    "course": "onroad",
@@ -11868,6 +12128,31 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "7f462aada6a6",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "12:00",
+   "end": "12:30",
+   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "ce0c222e96c4",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "4F",
+   "kind": "free",
+   "start": "13:00",
+   "end": "13:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
   },
   {
    "id": "727e326d02b0",
@@ -11896,6 +12181,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "1822010fec0d",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "13:30",
+   "end": "14:00",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "c17831042843",
    "venue": "spa",
    "course": "onroad",
@@ -11907,6 +12205,19 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "622946424558",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "14:00",
+   "end": "14:30",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
   },
   {
    "id": "bdf349277033",
@@ -11935,6 +12246,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "d775d49ee425",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "4F",
+   "kind": "free",
+   "start": "14:30",
+   "end": "15:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "f7053dedea4c",
    "venue": "spa",
    "course": "onroad",
@@ -11946,6 +12270,19 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "ad0370e47334",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "15:00",
+   "end": "15:30",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
   },
   {
    "id": "0312bfb13a61",
@@ -11974,6 +12311,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "79299f8ce964",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "15:30",
+   "end": "16:00",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "e6345a540b63",
    "venue": "spa",
    "course": "onroad",
@@ -11985,6 +12335,19 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "9e8a7572f382",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-09",
+   "title": "PIT予約 CL 講習日",
+   "kind": "school",
+   "start": "16:00",
+   "end": "17:00",
+   "url": "https://www1.ms-event.net/apweb/user/?a=timesc.timesc_list&sel_course=pit",
+   "note": "ゲートオープン 07:00",
+   "source": "autopolis.jp"
   },
   {
    "id": "609c35216a08",
@@ -12057,6 +12420,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "ef8b88c4243b",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "KSP",
+   "kind": "free",
+   "start": "09:00",
+   "end": "09:30",
+   "cls": "KSP",
+   "vehicle": "kart",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "f0ca799c0911",
    "venue": "spa",
    "course": "onroad",
@@ -12070,6 +12446,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "163267f75444",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "4TN",
+   "kind": "free",
+   "start": "09:30",
+   "end": "10:00",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "475888f42521",
    "venue": "spa",
    "course": "onroad",
@@ -12081,6 +12470,31 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "0473f43b2909",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "4F",
+   "kind": "free",
+   "start": "10:00",
+   "end": "10:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "42ebe6cd489d",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-10",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
+   "source": "autopolis.jp"
   },
   {
    "id": "f50770000b54",
@@ -12109,6 +12523,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "9fc7124e0440",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "KSP",
+   "kind": "free",
+   "start": "10:30",
+   "end": "11:00",
+   "cls": "KSP",
+   "vehicle": "kart",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "9828144b4643",
    "venue": "spa",
    "course": "onroad",
@@ -12120,6 +12547,19 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "6f020e4860c2",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "4TN",
+   "kind": "free",
+   "start": "11:00",
+   "end": "11:30",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
   },
   {
    "id": "83202673f40c",
@@ -12148,6 +12588,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "87aa715c75ed",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "4F",
+   "kind": "free",
+   "start": "11:30",
+   "end": "12:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "9ab527842290",
    "venue": "spa",
    "course": "onroad",
@@ -12159,6 +12612,31 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "dfd2e4808c2e",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "12:00",
+   "end": "12:30",
+   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "c84145742293",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "KSP",
+   "kind": "free",
+   "start": "13:00",
+   "end": "13:30",
+   "cls": "KSP",
+   "vehicle": "kart",
+   "source": "autopolis.jp"
   },
   {
    "id": "cc20d053a947",
@@ -12187,6 +12665,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "29d1b0edf9fd",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "4TN",
+   "kind": "free",
+   "start": "13:30",
+   "end": "14:00",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "5713ad1994c0",
    "venue": "spa",
    "course": "onroad",
@@ -12198,6 +12689,19 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "432cc372b5d3",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "4F",
+   "kind": "free",
+   "start": "14:00",
+   "end": "14:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
   },
   {
    "id": "0b4947059d83",
@@ -12226,6 +12730,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "95302b7ea59a",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "KSP",
+   "kind": "free",
+   "start": "14:30",
+   "end": "15:00",
+   "cls": "KSP",
+   "vehicle": "kart",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "0a4ad680dc21",
    "venue": "spa",
    "course": "onroad",
@@ -12237,6 +12754,19 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "47e17354ff4b",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "4TN",
+   "kind": "free",
+   "start": "15:00",
+   "end": "15:30",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
   },
   {
    "id": "360220a82dae",
@@ -12265,6 +12795,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "81fd7fe15de9",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "4F",
+   "kind": "free",
+   "start": "15:30",
+   "end": "16:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "a94f187b4d16",
    "venue": "spa",
    "course": "onroad",
@@ -12276,6 +12819,19 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "9d05547ab6e0",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-10",
+   "title": "PIT予約 CL 講習日",
+   "kind": "school",
+   "start": "16:00",
+   "end": "17:00",
+   "url": "https://www1.ms-event.net/apweb/user/?a=timesc.timesc_list&sel_course=pit",
+   "note": "ゲートオープン 07:00",
+   "source": "autopolis.jp"
   },
   {
    "id": "0da2fc8e78e6",
@@ -12317,16 +12873,15 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "18c7bfdfcc24",
+   "id": "e4418aa280ba",
    "venue": "ap",
    "course": "racing",
    "date": "2027-01-11",
-   "title": "HOLIDAY CHALLENGE",
-   "kind": "event",
-   "vehicle": "car",
-   "url": "https://autopolis.jp/ap/entry/car/holiday-challenge/",
-   "note": "主催: オートポリス",
-   "source": "autopolis.jp/entry"
+   "title": "ライセンス講習 設定日（CL）",
+   "kind": "open",
+   "cls": "CL",
+   "url": "https://autopolis.jp/ap/member/introduction/#license",
+   "source": "autopolis.jp"
   },
   {
    "id": "3c07c3148003",
@@ -12360,6 +12915,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "eab63521735a",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-11",
+   "title": "4TN",
+   "kind": "free",
+   "start": "09:00",
+   "end": "09:30",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "c51186f1e8ce",
    "venue": "spa",
    "course": "onroad",
@@ -12373,6 +12941,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "7d4548c46776",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-11",
+   "title": "4F",
+   "kind": "free",
+   "start": "09:30",
+   "end": "10:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "3dbf04e4d4c8",
    "venue": "spa",
    "course": "onroad",
@@ -12384,6 +12965,31 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "de4a36a12c56",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-11",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "10:00",
+   "end": "10:30",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "d109ab1a4b8a",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-11",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
+   "source": "autopolis.jp"
   },
   {
    "id": "9ff4cc99ca0a",
@@ -12412,6 +13018,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "88231252b13c",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-11",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "10:30",
+   "end": "11:00",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "a9c6d972b486",
    "venue": "spa",
    "course": "onroad",
@@ -12423,6 +13042,19 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "8117ae8df1bc",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-11",
+   "title": "4F",
+   "kind": "free",
+   "start": "11:00",
+   "end": "11:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
   },
   {
    "id": "86ccfb5f7ac8",
@@ -12451,6 +13083,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "276d6e51616e",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-11",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "11:30",
+   "end": "12:00",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "4de88aa936c2",
    "venue": "spa",
    "course": "onroad",
@@ -12462,6 +13107,31 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "bceae00d5e05",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-11",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "12:00",
+   "end": "12:30",
+   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "b53180f96bef",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-11",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "13:00",
+   "end": "13:30",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
   },
   {
    "id": "8fb27d57b569",
@@ -12490,6 +13160,19 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "3e1e0ddf4f39",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-11",
+   "title": "4F",
+   "kind": "free",
+   "start": "13:30",
+   "end": "14:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "a57f59cdca9c",
    "venue": "spa",
    "course": "onroad",
@@ -12501,6 +13184,19 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "3b337e46237c",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-11",
+   "title": "HOLIDAY CHALLENGE",
+   "kind": "event",
+   "start": "14:00",
+   "end": "16:00",
+   "url": "https://autopolis.jp/ap/entry/car/holiday-challenge/",
+   "note": "ゲートオープン 07:00",
+   "source": "autopolis.jp"
   },
   {
    "id": "515530495e28",
@@ -12581,6 +13277,18 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "1a7ca314e31f",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-11",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "16:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2026/12/taiken_winter.pdf",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "b604b8481c62",
    "venue": "spa",
    "course": "onroad",
@@ -12620,6 +13328,24 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "9b6708aa3199",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-12",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "87e1ca07440c",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-12",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "d1a8f15185be",
    "venue": "spa",
    "course": "onroad",
@@ -12638,6 +13364,24 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "e9d053ea27e4",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-13",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "de9172afce15",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-13",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "05397d4e9f6d",
    "venue": "spa",
    "course": "onroad",
@@ -12654,6 +13398,26 @@
    "title": "定休日",
    "kind": "closed",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "046c50bbf7da",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-14",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "02d0b223512f",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-14",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
   },
   {
    "id": "0d6d1c0c860f",
@@ -12947,6 +13711,26 @@
    "source": "autopolis.jp/spa"
   },
   {
+   "id": "903722ad131f",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-15",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "847e8e8d32d7",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-15",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
+  },
+  {
    "id": "340ee1c55a19",
    "venue": "spa",
    "course": "onroad",
@@ -13238,28 +14022,1416 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "86d721f223e0",
+   "id": "5c8782344ac7",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "ライセンス講習 設定日（CL）",
+   "kind": "open",
+   "cls": "CL",
+   "url": "https://autopolis.jp/ap/member/introduction/#license",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "f5a6266a72dd",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "09:00",
+   "end": "09:30",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "751ad0b1bfc5",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "09:30",
+   "end": "10:00",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "8863e9ec8f77",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "4F",
+   "kind": "free",
+   "start": "10:00",
+   "end": "10:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "d5d485d6fb1f",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-16",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "c5f7bb30dfb3",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "10:30",
+   "end": "11:00",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "c0358b4cd8f6",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "11:00",
+   "end": "11:30",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "571ff475dffe",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "4F",
+   "kind": "free",
+   "start": "11:30",
+   "end": "12:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "c189547feccb",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "12:00",
+   "end": "12:30",
+   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "b46c59956aee",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "13:00",
+   "end": "13:30",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "5fb48f9128f6",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "13:30",
+   "end": "14:00",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "2e1ecec518ee",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "4F",
+   "kind": "free",
+   "start": "14:00",
+   "end": "14:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "584a231442d7",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "14:30",
+   "end": "15:00",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "f5d9f7983a17",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "15:00",
+   "end": "15:30",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "e0fb348993f0",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-16",
+   "title": "4F",
+   "kind": "free",
+   "start": "15:30",
+   "end": "16:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "971bf6a3170f",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "ライセンス講習 設定日（CL）",
+   "kind": "open",
+   "cls": "CL",
+   "url": "https://autopolis.jp/ap/member/introduction/#license",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "58b4578bfb9f",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "4F",
+   "kind": "free",
+   "start": "09:00",
+   "end": "09:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "c28e1872a117",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "4TN",
+   "kind": "free",
+   "start": "09:30",
+   "end": "10:00",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "9963ffaca8df",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "KSP",
+   "kind": "free",
+   "start": "10:00",
+   "end": "10:30",
+   "cls": "KSP",
+   "vehicle": "kart",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "8acdad3308c6",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-17",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "50d20d6ffd38",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "4F",
+   "kind": "free",
+   "start": "10:30",
+   "end": "11:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "491457d97a90",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "4TN",
+   "kind": "free",
+   "start": "11:00",
+   "end": "11:30",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "94062f08a4d1",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "KSP",
+   "kind": "free",
+   "start": "11:30",
+   "end": "12:00",
+   "cls": "KSP",
+   "vehicle": "kart",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "4191011e2692",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "12:00",
+   "end": "12:30",
+   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "75d779742716",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "4F",
+   "kind": "free",
+   "start": "13:00",
+   "end": "13:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "f0b3460f5cb0",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "4TN",
+   "kind": "free",
+   "start": "13:30",
+   "end": "14:00",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "da481d2c9a1b",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "KSP",
+   "kind": "free",
+   "start": "14:00",
+   "end": "14:30",
+   "cls": "KSP",
+   "vehicle": "kart",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "1e17b75746be",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "4F",
+   "kind": "free",
+   "start": "14:30",
+   "end": "15:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "74b463abddf5",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "4TN",
+   "kind": "free",
+   "start": "15:00",
+   "end": "15:30",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "83553f8c6139",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "KSP",
+   "kind": "free",
+   "start": "15:30",
+   "end": "16:00",
+   "cls": "KSP",
+   "vehicle": "kart",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "e3b202928a28",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-17",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "16:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2026/12/taiken_winter.pdf",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "b0591b6d4c75",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-18",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "d1802e93ede8",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-18",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "ff79dd4ee756",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-19",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "6e4e18adb5d3",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-19",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "7133cf353c07",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-20",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "b539a32b24a8",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-20",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "712895a37065",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-21",
+   "title": "4TN",
+   "kind": "free",
+   "start": "10:00",
+   "end": "10:30",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "acd4541f0ee6",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-21",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "52022a8f4323",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-21",
+   "title": "4F",
+   "kind": "free",
+   "start": "10:30",
+   "end": "11:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "174bc8692459",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-21",
+   "title": "4TN",
+   "kind": "free",
+   "start": "11:00",
+   "end": "11:30",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "486984da734c",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-21",
+   "title": "4F",
+   "kind": "free",
+   "start": "11:30",
+   "end": "12:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "6261c222de4d",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-21",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "12:00",
+   "end": "12:30",
+   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "505c3964aacf",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-21",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "13:00",
+   "end": "13:30",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "6c9aea04ee2c",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-21",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "13:30",
+   "end": "14:00",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "d737a3ed42f6",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-21",
+   "title": "4F",
+   "kind": "free",
+   "start": "14:00",
+   "end": "14:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "f5bde900101e",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-21",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "14:30",
+   "end": "15:00",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "addda667740f",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-21",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "15:00",
+   "end": "15:30",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "52178a9d7c98",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-21",
+   "title": "4F",
+   "kind": "free",
+   "start": "15:30",
+   "end": "16:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "0d241b249f6c",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-21",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "16:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2026/12/taiken_winter.pdf",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "fc167a6fb9c9",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-22",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "50e03f36b728",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-22",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "b87ba5d83c73",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "ライセンス講習 設定日（CL）",
+   "kind": "open",
+   "cls": "CL",
+   "url": "https://autopolis.jp/ap/member/introduction/#license",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "a0ba928a017d",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "4F",
+   "kind": "free",
+   "start": "09:00",
+   "end": "09:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "cfcd2ffc5f10",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "09:30",
+   "end": "10:00",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "35b4c80e1014",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "10:00",
+   "end": "10:30",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "cd46d7ed4cb2",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-23",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "0803aa7672df",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "4F",
+   "kind": "free",
+   "start": "10:30",
+   "end": "11:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "c403024e0b17",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "11:00",
+   "end": "11:30",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "2c4f552e2e7d",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "11:30",
+   "end": "12:00",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "1c98c40e04b0",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "12:00",
+   "end": "12:30",
+   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "dbd8c9f21553",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "4F",
+   "kind": "free",
+   "start": "13:00",
+   "end": "13:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "734bf96686d6",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "13:30",
+   "end": "14:00",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "b3bfd66760a6",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "14:00",
+   "end": "14:30",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "83c6947892e7",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "4F",
+   "kind": "free",
+   "start": "14:30",
+   "end": "15:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "df849a613a12",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "15:00",
+   "end": "15:30",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "16b507de22b0",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-23",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "15:30",
+   "end": "16:00",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "8a539d59898e",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "ライセンス講習 設定日（CL）",
+   "kind": "open",
+   "cls": "CL",
+   "url": "https://autopolis.jp/ap/member/introduction/#license",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "e8e8eef37a4b",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "09:00",
+   "end": "09:30",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "3e67c780bee4",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "09:30",
+   "end": "10:00",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "47ada7b0dc32",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "4F",
+   "kind": "free",
+   "start": "10:00",
+   "end": "10:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "5cfcb5570c29",
    "venue": "ap",
    "course": "lakeside",
    "date": "2027-01-24",
-   "title": "HOLIDAY DRIVING SCHOOL",
+   "title": "HOLIDAY DRIVING SCHOOL supported by DUNLOP",
    "kind": "school",
+   "start": "10:00",
+   "end": "17:00",
    "vehicle": "car",
    "url": "https://autopolis.jp/ap/entry/car/holiday-driving_school/",
-   "note": "主催: オートポリス",
-   "source": "autopolis.jp/entry"
+   "note": "ゲートオープン 07:00",
+   "source": "autopolis.jp"
   },
   {
-   "id": "2f54c94148be",
+   "id": "80202798cc17",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "10:30",
+   "end": "11:00",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "9909b81936ef",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "11:00",
+   "end": "11:30",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "440ecee7baf5",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "4F",
+   "kind": "free",
+   "start": "11:30",
+   "end": "12:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "9b3ab10ef5cb",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "12:00",
+   "end": "12:30",
+   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "0d00ccc927b2",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "13:00",
+   "end": "13:30",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "502f5bae87f3",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "13:30",
+   "end": "14:00",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "625f85203034",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "4F",
+   "kind": "free",
+   "start": "14:00",
+   "end": "14:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "4a39a9cff703",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "14:30",
+   "end": "15:00",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "bc5b22ddae48",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "15:00",
+   "end": "15:30",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "cda7ca4960a1",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "4F",
+   "kind": "free",
+   "start": "15:30",
+   "end": "16:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "905db82fc166",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-24",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "16:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2026/12/taiken_winter.pdf",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "10b08d2e0a94",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-25",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "b098de2378fb",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-25",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "c689b1b59c14",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-26",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "afffde28dd9c",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-26",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "4961263b4039",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-27",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "3534a9969596",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-27",
+   "title": "定休日",
+   "kind": "closed",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "59f0e939d326",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-28",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "df8514bde2f9",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-28",
+   "title": "コースメンテナンス",
+   "kind": "closed",
+   "note": "ゲートオープン 09:00",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "824cac960e17",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-29",
+   "title": "4F",
+   "kind": "free",
+   "start": "10:00",
+   "end": "10:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "019d9b405fc1",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-29",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "1a59333bd338",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-29",
+   "title": "4TN",
+   "kind": "free",
+   "start": "10:30",
+   "end": "11:00",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "f5a34247b132",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-29",
+   "title": "4F",
+   "kind": "free",
+   "start": "11:00",
+   "end": "11:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "716b4e8bff7f",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-29",
+   "title": "4TN",
+   "kind": "free",
+   "start": "11:30",
+   "end": "12:00",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "704d48f57285",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-29",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "12:00",
+   "end": "12:30",
+   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "466bf36b1af9",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-29",
+   "title": "4F",
+   "kind": "free",
+   "start": "13:00",
+   "end": "13:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "0e1f0dadeb70",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-29",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "13:30",
+   "end": "14:00",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "9c50c7340d3f",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-29",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "14:00",
+   "end": "14:30",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "ceea9f4edd3a",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-29",
+   "title": "4F",
+   "kind": "free",
+   "start": "14:30",
+   "end": "15:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "2119bf525c88",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-29",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "15:00",
+   "end": "15:30",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "56473ec4f892",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-29",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "15:30",
+   "end": "16:00",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "84cfbbccbe59",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-30",
+   "title": "ライセンス講習 設定日（CL）",
+   "kind": "open",
+   "cls": "CL",
+   "url": "https://autopolis.jp/ap/member/introduction/#license",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "eb2b5a0e5f0d",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-30",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "09:00",
+   "end": "09:30",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "b34379e0fc15",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-30",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "09:30",
+   "end": "10:00",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "4fa853d01a96",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-30",
+   "title": "4F",
+   "kind": "free",
+   "start": "10:00",
+   "end": "10:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "081b3924c3b7",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-30",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "5ecb9e548621",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-30",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "10:30",
+   "end": "11:00",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "e1a331ba5394",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-30",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "11:00",
+   "end": "11:30",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "8c2d145639de",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-30",
+   "title": "4F",
+   "kind": "free",
+   "start": "11:30",
+   "end": "12:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "063c061ecf8d",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-30",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "12:00",
+   "end": "12:30",
+   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "3c612a49672b",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-30",
+   "title": "4TN",
+   "kind": "free",
+   "start": "13:00",
+   "end": "13:30",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "0e6edf585469",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-30",
+   "title": "4F",
+   "kind": "free",
+   "start": "13:30",
+   "end": "14:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "34338942aada",
    "venue": "ap",
    "course": "racing",
    "date": "2027-01-30",
    "title": "HOLIDAY RUNRUN",
    "kind": "event",
-   "vehicle": "car",
+   "start": "14:00",
+   "end": "16:00",
    "url": "https://autopolis.jp/ap/entry/car/holiday-runrun/",
-   "note": "主催: オートポリス",
-   "source": "autopolis.jp/entry"
+   "note": "ゲートオープン 07:00",
+   "source": "autopolis.jp"
   },
   {
    "id": "d09c21841b0d",
@@ -13271,6 +15443,180 @@
    "vehicle": "car",
    "url": "https://autopolis.jp/ap/wp-content/uploads/2026/11/2027_super_lap_an_fin.pdf",
    "note": "主催: オートポリス",
+   "source": "autopolis.jp/entry"
+  },
+  {
+   "id": "b16c3a51b285",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-31",
+   "title": "ライセンス講習 設定日（CL）",
+   "kind": "open",
+   "cls": "CL",
+   "url": "https://autopolis.jp/ap/member/introduction/#license",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "9f4458443843",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-31",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "09:00",
+   "end": "09:30",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "2e504311957f",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-31",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "09:30",
+   "end": "10:00",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "b15507cb2e43",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-31",
+   "title": "4F",
+   "kind": "free",
+   "start": "10:00",
+   "end": "10:30",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "1dc20174c1f4",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-31",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "f307a32b956e",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-31",
+   "title": "4TN-B",
+   "kind": "free",
+   "start": "10:30",
+   "end": "11:00",
+   "cls": "4TN-B",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "525189eab08b",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-31",
+   "title": "4TN-A",
+   "kind": "free",
+   "start": "11:00",
+   "end": "11:30",
+   "cls": "4TN-A",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "43554997f712",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-31",
+   "title": "4F",
+   "kind": "free",
+   "start": "11:30",
+   "end": "12:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "af79056484a1",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-31",
+   "title": "体験走行",
+   "kind": "trial",
+   "start": "12:00",
+   "end": "12:30",
+   "url": "https://autopolis.jp/ap/member/sports-run/racing-course-schedule/entry/trial-run/",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "a974f43ceb4a",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-31",
+   "title": "S-LAP",
+   "kind": "event",
+   "start": "13:00",
+   "end": "14:00",
+   "url": "https://autopolis.jp/ap/wp-content/uploads/2026/11/2027_super_lap_an_fin.pdf",
+   "note": "ゲートオープン 07:00",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "187b92631dbb",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-31",
+   "title": "4TN",
+   "kind": "free",
+   "start": "14:00",
+   "end": "14:30",
+   "cls": "4TN",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "226859f75f4a",
+   "venue": "ap",
+   "course": "racing",
+   "date": "2027-01-31",
+   "title": "4F",
+   "kind": "free",
+   "start": "14:30",
+   "end": "15:00",
+   "cls": "4F",
+   "vehicle": "car",
+   "source": "autopolis.jp"
+  },
+  {
+   "id": "b8c0ef95d48e",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-03-22",
+   "title": "660FESTIVAL CIRCUIT MTG",
+   "kind": "event",
+   "vehicle": "car",
+   "url": "https://ssl.form-mailer.jp/fms/43ffc068889086",
+   "note": "主催: ガレージディジョン",
+   "source": "autopolis.jp/entry"
+  },
+  {
+   "id": "be4790f15a00",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-03-22",
+   "title": "貸切",
+   "kind": "event",
+   "vehicle": "car",
    "source": "autopolis.jp/entry"
   },
   {
