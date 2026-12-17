@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T18:27:02+09:00",
- "today": "2026-12-16",
+ "generated_at": "2026-12-17T10:43:39+09:00",
+ "today": "2026-12-17",
  "venues": {
   "hsr": {
    "name": "HSR九州",
@@ -13410,16 +13410,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "02d0b223512f",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2027-01-14",
-   "title": "コースメンテナンス",
-   "kind": "closed",
-   "note": "ゲートオープン 09:00",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "0d6d1c0c860f",
    "venue": "spa",
    "course": "onroad",
@@ -13475,6 +13465,18 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "308b4d996cb4",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-14",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
+   "source": "autopolis.jp"
   },
   {
    "id": "12336bd9ffc3",
@@ -13721,16 +13723,6 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "847e8e8d32d7",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2027-01-15",
-   "title": "コースメンテナンス",
-   "kind": "closed",
-   "note": "ゲートオープン 09:00",
-   "source": "autopolis.jp"
-  },
-  {
    "id": "340ee1c55a19",
    "venue": "spa",
    "course": "onroad",
@@ -13786,6 +13778,18 @@
    "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
+  },
+  {
+   "id": "17591b7ebfbb",
+   "venue": "ap",
+   "course": "lakeside",
+   "date": "2027-01-15",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
+   "source": "autopolis.jp"
   },
   {
    "id": "e71cfd64bd4c",
@@ -14646,13 +14650,15 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "50e03f36b728",
+   "id": "5cf0d4f90e1f",
    "venue": "ap",
    "course": "lakeside",
    "date": "2027-01-22",
-   "title": "コースメンテナンス",
-   "kind": "closed",
-   "note": "ゲートオープン 09:00",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
    "source": "autopolis.jp"
   },
   {
@@ -15062,13 +15068,15 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "b098de2378fb",
+   "id": "e59ac44474c3",
    "venue": "ap",
    "course": "lakeside",
    "date": "2027-01-25",
-   "title": "コースメンテナンス",
-   "kind": "closed",
-   "note": "ゲートオープン 09:00",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
    "source": "autopolis.jp"
   },
   {
@@ -15118,13 +15126,15 @@
    "source": "autopolis.jp"
   },
   {
-   "id": "df8514bde2f9",
+   "id": "f2bb5d9552b7",
    "venue": "ap",
    "course": "lakeside",
    "date": "2027-01-28",
-   "title": "コースメンテナンス",
-   "kind": "closed",
-   "note": "ゲートオープン 09:00",
+   "title": "貸切予約 受付中（7日前まで）",
+   "kind": "open",
+   "start": "10:00",
+   "end": "17:00",
+   "url": "https://autopolis.jp/ap/facility/course-map/lake-side-course/",
    "source": "autopolis.jp"
   },
   {
