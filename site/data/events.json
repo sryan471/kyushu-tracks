@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T10:03:57+09:00",
- "today": "2026-12-23",
+ "generated_at": "2026-12-24T10:11:13+09:00",
+ "today": "2026-12-24",
  "venues": {
   "hsr": {
    "name": "HSR九州",
@@ -160,7 +160,7 @@
    "label": "オンロードコーススケジュール",
    "url": "https://autopolis.jp/spa/member/sports-run/course-schedule/",
    "ok": true,
-   "count": 1112,
+   "count": 1104,
    "note": "12月(12/19更新)、1月(12/19更新)、2月(12/23更新)"
   },
   {
@@ -17904,54 +17904,26 @@
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "54ef1dbf9910",
+   "id": "d7514a087fd7",
    "venue": "spa",
    "course": "onroad",
    "date": "2027-02-28",
-   "title": "A",
-   "kind": "free",
-   "start": "13:40",
-   "end": "14:00",
-   "cls": "A",
-   "vehicle": "bike",
+   "title": "貸切",
+   "kind": "private",
+   "start": "13:00",
+   "end": "16:00",
    "source": "autopolis.jp/spa"
   },
   {
-   "id": "396ad3bb5cdd",
+   "id": "30b34874ae26",
    "venue": "spa",
    "course": "onroad",
    "date": "2027-02-28",
-   "title": "B",
+   "title": "MQ",
    "kind": "free",
-   "start": "14:00",
-   "end": "14:20",
-   "cls": "B",
-   "vehicle": "bike",
-   "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "6bb0e08febf5",
-   "venue": "spa",
-   "course": "onroad",
-   "date": "2027-02-28",
-   "title": "A",
-   "kind": "free",
-   "start": "15:00",
-   "end": "15:20",
-   "cls": "A",
-   "vehicle": "bike",
-   "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "fa234f03f47f",
-   "venue": "spa",
-   "course": "onroad",
-   "date": "2027-02-28",
-   "title": "B",
-   "kind": "free",
-   "start": "15:20",
-   "end": "15:40",
-   "cls": "B",
+   "start": "16:00",
+   "end": "16:20",
+   "cls": "MQ",
    "vehicle": "bike",
    "source": "autopolis.jp/spa"
   },
