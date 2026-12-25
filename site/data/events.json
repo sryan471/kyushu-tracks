@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T10:11:13+09:00",
- "today": "2026-12-24",
+ "generated_at": "2026-12-25T10:05:25+09:00",
+ "today": "2026-12-25",
  "venues": {
   "hsr": {
    "name": "HSR九州",
@@ -205,7 +205,7 @@
    "label": "4輪走行会一覧",
    "url": "https://autopolis.jp/ap/entry/car/",
    "ok": true,
-   "count": 9,
+   "count": 7,
    "note": null
   },
   {
@@ -6268,17 +6268,6 @@
    "title": "定休日",
    "kind": "closed",
    "source": "autopolis.jp/spa"
-  },
-  {
-   "id": "14c4a93daeef",
-   "venue": "ap",
-   "course": "lakeside",
-   "date": "2026-12-23",
-   "title": "走行会",
-   "kind": "event",
-   "vehicle": "car",
-   "note": "主催: Subakyu Motorsports Club",
-   "source": "autopolis.jp/entry"
   },
   {
    "id": "55cb71cc5ea1",
